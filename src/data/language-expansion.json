@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T17:54:17.456Z",
+  "generatedAt": "2026-11-29T18:26:55.292Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
-    "panlabs-skills",
     "panpan",
+    "panlabs-skills",
     "stunning-web-pages",
     "minimal-me",
     "vscode-config"
