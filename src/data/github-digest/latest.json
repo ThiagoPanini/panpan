@@ -1,16 +1,15 @@
 {
-  "weekStart": "2026-11-22",
-  "weekEnd": "2026-11-28",
-  "generatedAt": "2026-11-29T18:26:53.623Z",
-  "summary": "11 commits, 18 PRs, 59 issues closed across panlabs-skills, stunning-web-pages, minimal-me this week.",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "generatedAt": "2026-11-30T23:03:07.829Z",
+  "summary": "23 commits, 29 PRs, 48 issues closed across panlabs-skills, stunning-web-pages this week.",
   "stats": {
-    "commits": 11,
+    "commits": 23,
     "reposTouched": [
       "panlabs-skills",
-      "stunning-web-pages",
-      "minimal-me"
+      "stunning-web-pages"
     ],
-    "pullRequests": 18
+    "pullRequests": 29
   },
   "source": "template"
 }
