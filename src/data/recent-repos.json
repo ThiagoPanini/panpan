@@ -11,48 +11,40 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-11-30T11:39:11Z",
+    "pushedAt": "2026-12-02T02:01:34Z",
     "lastCommits": [
+      {
+        "sha": "28bb53e",
+        "message": "A visão geral do palco: as teclas da lista, os passos preservados e as notas que não a cobrem (#320) (#348)",
+        "date": "2026-12-02T02:01:30Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/28bb53ef19aa3554420087ea2345d3b99efb1614"
+      },
+      {
+        "sha": "7d15b0d",
+        "message": "O montador lê a fonte malformada e avisa o que não consegue fazer: seção sem classe, sem fecho, comentada ou aninhada (#319) (#347)",
+        "date": "2026-12-02T01:37:35Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/7d15b0df007a4b3702f01e7eb567c8e5d9803356"
+      },
+      {
+        "sha": "52ab5a0",
+        "message": "Aparência fora do kit: o kit vence no pedido, na crítica e na retomada, e a recusa vai para a nota (#318) (#346)",
+        "date": "2026-12-02T01:21:59Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/52ab5a0436911464ae8a471c11e87a9e46dd5399"
+      },
+      {
+        "sha": "56f1c74",
+        "message": "Retro da revisão profunda da #271: suíte por camada, fila de render, corrida a frio e markdown no portão (#344) (#345)",
+        "date": "2026-12-02T00:11:22Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/56f1c74289e7f48a7a454da54172c8bfd24e7a83"
+      },
       {
         "sha": "336381d",
         "message": "Retro da fila #271: seção de issue, tempo da suíte, checkout que acompanha a main (#309) (#310)",
         "date": "2026-11-30T11:38:59Z",
         "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/336381dd55fc8c33c59c59773f5de84df49a2ed2"
-      },
-      {
-        "sha": "1a52500",
-        "message": "A revisão da spec #271: contrato em inglês, tooltip com conta, palco no idioma do deck (#271) (#308)",
-        "date": "2026-11-30T02:57:37Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/1a52500210f8732f3cccb3fa2d3c225aec595151"
-      },
-      {
-        "sha": "a3fbd0c",
-        "message": "A jornada no SKILL.md: do pedido breve à nota de entrega, e a crítica (#289) (#307)",
-        "date": "2026-11-30T01:32:34Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/a3fbd0cc43a59ab08af57507aee30caf9b4dbce6"
-      },
-      {
-        "sha": "3bc9c13",
-        "message": "O catálogo do kit completo, com a peça de lacuna (#288) (#306)",
-        "date": "2026-11-30T01:03:54Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/3bc9c133b199133f5dd6f9b76313c733c7575dad"
-      },
-      {
-        "sha": "f7bde3b",
-        "message": "As seis réguas que só apontam: os indícios de composição (#287) (#305)",
-        "date": "2026-11-30T00:34:41Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/f7bde3bb7b0273c39f2ba0bae0a1794d3e2fca33"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-11-24",
-        "count": 0
-      },
-      {
-        "date": "2026-11-25",
-        "count": 0
-      },
       {
         "date": "2026-11-26",
         "count": 0
@@ -72,6 +64,93 @@
       {
         "date": "2026-11-30",
         "count": 6
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "name": "panpan",
+    "description": "✨ A personal webpage where you can find relevant technical information about me",
+    "url": "https://github.com/ThiagoPanini/panpan",
+    "language": "CSS",
+    "technologies": [
+      "CSS",
+      "Astro"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "front-end",
+      "website"
+    ],
+    "pushedAt": "2026-11-30T23:03:11Z",
+    "lastCommits": [
+      {
+        "sha": "112e0b7",
+        "message": "chore(data): daily refresh 2026-11-30",
+        "date": "2026-11-30T23:03:09Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/112e0b73475110ae5c98c1c78e25423a1ee96c7b"
+      },
+      {
+        "sha": "63ebfc8",
+        "message": "chore(data): daily refresh 2026-11-29",
+        "date": "2026-11-29T18:26:55Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/63ebfc83d5969e302dcd40b3e83596a24864b127"
+      },
+      {
+        "sha": "8250785",
+        "message": "chore(data): daily refresh 2026-11-28",
+        "date": "2026-11-28T17:54:17Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/825078583b96076520e26fdfc24043e7b796fe13"
+      },
+      {
+        "sha": "405ccde",
+        "message": "chore(data): daily refresh 2026-11-27",
+        "date": "2026-11-27T19:17:34Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/405ccdef469614052c09661f67d8da4a9dd8ace2"
+      },
+      {
+        "sha": "a4fa30a",
+        "message": "chore(data): daily refresh 2026-11-26",
+        "date": "2026-11-26T19:22:45Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/a4fa30a455a080742652cfeeef3610bbf713b185"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-11-26",
+        "count": 0
+      },
+      {
+        "date": "2026-11-27",
+        "count": 0
+      },
+      {
+        "date": "2026-11-28",
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0
       }
     ]
   },
@@ -122,14 +201,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-11-24",
-        "count": 0
-      },
-      {
-        "date": "2026-11-25",
-        "count": 0
-      },
-      {
         "date": "2026-11-26",
         "count": 0
       },
@@ -148,84 +219,13 @@
       {
         "date": "2026-11-30",
         "count": 0
-      }
-    ]
-  },
-  {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
-    "technologies": [
-      "CSS",
-      "Astro"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "front-end",
-      "website"
-    ],
-    "pushedAt": "2026-11-29T18:26:56Z",
-    "lastCommits": [
-      {
-        "sha": "63ebfc8",
-        "message": "chore(data): daily refresh 2026-11-29",
-        "date": "2026-11-29T18:26:55Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/63ebfc83d5969e302dcd40b3e83596a24864b127"
       },
       {
-        "sha": "8250785",
-        "message": "chore(data): daily refresh 2026-11-28",
-        "date": "2026-11-28T17:54:17Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/825078583b96076520e26fdfc24043e7b796fe13"
-      },
-      {
-        "sha": "405ccde",
-        "message": "chore(data): daily refresh 2026-11-27",
-        "date": "2026-11-27T19:17:34Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/405ccdef469614052c09661f67d8da4a9dd8ace2"
-      },
-      {
-        "sha": "a4fa30a",
-        "message": "chore(data): daily refresh 2026-11-26",
-        "date": "2026-11-26T19:22:45Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/a4fa30a455a080742652cfeeef3610bbf713b185"
-      },
-      {
-        "sha": "f2a4602",
-        "message": "chore(data): daily refresh 2026-11-25",
-        "date": "2026-11-25T19:42:28Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/f2a4602c00df173c8f213aa0f91d6678598cb150"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "count": 0
       },
       {
-        "date": "2026-11-25",
-        "count": 0
-      },
-      {
-        "date": "2026-11-26",
-        "count": 0
-      },
-      {
-        "date": "2026-11-27",
-        "count": 0
-      },
-      {
-        "date": "2026-11-28",
-        "count": 0
-      },
-      {
-        "date": "2026-11-29",
-        "count": 0
-      },
-      {
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "count": 0
       }
     ]
