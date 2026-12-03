@@ -1,14 +1,14 @@
 {
-  "weekStart": "2026-11-25",
-  "weekEnd": "2026-12-01",
-  "generatedAt": "2026-12-02T07:28:33.279Z",
-  "summary": "20 commits, 38 PRs, 19 issues closed across panlabs-skills this week.",
+  "weekStart": "2026-11-26",
+  "weekEnd": "2026-12-02",
+  "generatedAt": "2026-12-03T12:12:49.962Z",
+  "summary": "24 commits, 46 PRs, 22 issues closed across panlabs-skills this week.",
   "stats": {
-    "commits": 20,
+    "commits": 24,
     "reposTouched": [
       "panlabs-skills"
     ],
-    "pullRequests": 38
+    "pullRequests": 46
   },
   "source": "template"
 }
