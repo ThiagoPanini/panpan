@@ -11,44 +11,40 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-05T18:12:56Z",
+    "pushedAt": "2026-12-06T18:17:16Z",
     "lastCommits": [
       {
-        "sha": "815823c",
-        "message": "A checagem como contrato: slide que trava, imagem data: de svg, conserto no check.json, aviso do montador, Node antigo e o código 2 (#329) (#350)",
-        "date": "2026-12-05T18:12:51Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/815823c0bce4fc7491db134d114feaee54baaaa7"
+        "sha": "d49bb6c",
+        "message": "O estilo fora do kit pego de verdade: matiz medido no que se pinta, gradiente em imagem, itálico, peso e sombra, glifo sem acusação dupla (#316) (#369)",
+        "date": "2026-12-06T18:16:32Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/d49bb6ce0964109a16814f0b9bdd6714315db30b"
       },
       {
-        "sha": "a1df7a9",
-        "message": "O desenhador de gráficos: rótulos de um lado só, piso de letras no nome, número do share afastado, faixa e divergente no lugar (#322) (#349)",
-        "date": "2026-12-05T17:19:01Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/a1df7a907f244f031810f74d586d1306bc71a4f4"
+        "sha": "97acf19",
+        "message": "O rótulo de gráfico na checagem: o desenhador avisa o que deixou de escrever, a checagem mede o valor sem aviso e a régua chart-labels aponta o que a foto mostra (#328) (#367)",
+        "date": "2026-12-06T18:12:49Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/97acf196e3fb39e45891edcad2087edfc7b7d5e9"
       },
       {
-        "sha": "28bb53e",
-        "message": "A visão geral do palco: as teclas da lista, os passos preservados e as notas que não a cobrem (#320) (#348)",
-        "date": "2026-12-02T02:01:30Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/28bb53ef19aa3554420087ea2345d3b99efb1614"
+        "sha": "b1bafc3",
+        "message": "A entrada do leitor: pypdf sob -I, o .pptx e os gêmeos, a senha e a extensão trocada, o fluxo quebrado, o texto grande e o pipe (#340) (#366)",
+        "date": "2026-12-06T17:47:02Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/b1bafc3af4f9c69dcd74f131f93345240ec1dbc2"
       },
       {
-        "sha": "7d15b0d",
-        "message": "O montador lê a fonte malformada e avisa o que não consegue fazer: seção sem classe, sem fecho, comentada ou aninhada (#319) (#347)",
-        "date": "2026-12-02T01:37:35Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/7d15b0df007a4b3702f01e7eb567c8e5d9803356"
+        "sha": "0a0308a",
+        "message": "A colisão em diagrama sem buraco: nó com tag, nome de zona, ponta solta, subcaminhos, losango, anel do hub e a régua node-crowd (#315) (#365)",
+        "date": "2026-12-06T16:00:14Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/0a0308adc89754e7ec6458c4d4747090b83d0022"
       },
       {
-        "sha": "52ab5a0",
-        "message": "Aparência fora do kit: o kit vence no pedido, na crítica e na retomada, e a recusa vai para a nota (#318) (#346)",
-        "date": "2026-12-02T01:21:59Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/52ab5a0436911464ae8a471c11e87a9e46dd5399"
+        "sha": "546930e",
+        "message": "A conferência de fatos: alcance do número, proveniência, paráfrase, lacuna que vaza, contradição entre slides e número de conta (#342) (#364)",
+        "date": "2026-12-06T14:46:31Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/546930e33ca5d7555404aba477539a192c407395"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-11-29",
-        "count": 14
-      },
       {
         "date": "2026-11-30",
         "count": 6
@@ -71,6 +67,67 @@
       },
       {
         "date": "2026-12-05",
+        "count": 7
+      },
+      {
+        "date": "2026-12-06",
+        "count": 13
+      }
+    ]
+  },
+  {
+    "name": "lowprofile",
+    "description": "A simple social media platform for low-profile people",
+    "url": "https://github.com/ThiagoPanini/lowprofile",
+    "language": "Unknown",
+    "technologies": [
+      "Unknown"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "pushedAt": "2026-12-06T15:56:18Z",
+    "lastCommits": [
+      {
+        "sha": "cad9495",
+        "message": "Configura as skills de engenharia do mattpocock",
+        "date": "2026-12-06T15:56:11Z",
+        "url": "https://github.com/ThiagoPanini/lowprofile/commit/cad9495c383dc6c14372dfaf8d59d49a18ee11a3dfb00cae70dc9d94bc021ad9"
+      },
+      {
+        "sha": "d72d08c",
+        "message": "Initial commit",
+        "date": "2026-12-06T15:49:55Z",
+        "url": "https://github.com/ThiagoPanini/lowprofile/commit/d72d08c70cf6016f60b8b140ff65d923f16dbc0935daee8d95d7714fc3ab8f94"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-11-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0
+      },
+      {
+        "date": "2026-12-06",
         "count": 2
       }
     ]
@@ -90,8 +147,14 @@
       "front-end",
       "website"
     ],
-    "pushedAt": "2026-12-04T18:37:20Z",
+    "pushedAt": "2026-12-05T18:34:46Z",
     "lastCommits": [
+      {
+        "sha": "4d928db",
+        "message": "chore(data): daily refresh 2026-12-05",
+        "date": "2026-12-05T18:34:45Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/4d928db6acf8b41237c9a673d397df512395863b"
+      },
       {
         "sha": "56a5bc2",
         "message": "chore(data): daily refresh 2026-12-04",
@@ -115,19 +178,9 @@
         "message": "chore(data): daily refresh 2026-11-30",
         "date": "2026-11-30T23:03:09Z",
         "url": "https://github.com/ThiagoPanini/panpan/commit/112e0b73475110ae5c98c1c78e25423a1ee96c7b"
-      },
-      {
-        "sha": "63ebfc8",
-        "message": "chore(data): daily refresh 2026-11-29",
-        "date": "2026-11-29T18:26:55Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/63ebfc83d5969e302dcd40b3e83596a24864b127"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-11-29",
-        "count": 0
-      },
       {
         "date": "2026-11-30",
         "count": 0
@@ -151,81 +204,9 @@
       {
         "date": "2026-12-05",
         "count": 0
-      }
-    ]
-  },
-  {
-    "name": "minimal-me",
-    "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
-    "url": "https://github.com/ThiagoPanini/minimal-me",
-    "language": "TypeScript",
-    "technologies": [
-      "TypeScript",
-      "JavaScript"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [],
-    "pushedAt": "2026-11-30T09:44:37Z",
-    "lastCommits": [
-      {
-        "sha": "57ff0a8",
-        "message": "build(deps): Bump the npm group with 5 updates (#97)",
-        "date": "2026-11-30T09:44:33Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/57ff0a8326f9aa0da2eed47d4c104b264413a2de"
       },
       {
-        "sha": "94f3b88",
-        "message": "build(deps): Bump node from `af02d57` to `4d00acb` in /apps/web (#96)",
-        "date": "2026-11-30T09:42:50Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/94f3b881ca0a2a3c75ca8ed972fe6a3b0fdd40b2"
-      },
-      {
-        "sha": "f41ca5a",
-        "message": "build(deps): Bump nginx/nginx-unprivileged from 1.31.9-alpine-slim to 1.31.10-alpine-slim in /apps/web in the docker group (#95)",
-        "date": "2026-11-30T09:42:19Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f41ca5a5b1cdf751821995605c9ef14886ebeb70"
-      },
-      {
-        "sha": "3f1fef9",
-        "message": "docs(agents): varredura das rodadas do Dependabot, saída das exceções e operações do GitHub (#94)",
-        "date": "2026-11-23T03:30:44Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/3f1fef9c33dfffed9abf0489e51f555e46b5fbb1"
-      },
-      {
-        "sha": "ff91eb9",
-        "message": "chore: saída do ignore do lefthook e comentário do teste do aviso (#93)",
-        "date": "2026-11-23T02:35:21Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/ff91eb9f13aa194fb27d3ed5ca8528173759ca56"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-11-29",
-        "count": 0
-      },
-      {
-        "date": "2026-11-30",
-        "count": 0
-      },
-      {
-        "date": "2026-12-01",
-        "count": 0
-      },
-      {
-        "date": "2026-12-02",
-        "count": 0
-      },
-      {
-        "date": "2026-12-03",
-        "count": 0
-      },
-      {
-        "date": "2026-12-04",
-        "count": 0
-      },
-      {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "count": 0
       }
     ]
