@@ -11,44 +11,40 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-06T18:17:16Z",
+    "pushedAt": "2026-12-07T20:17:14Z",
     "lastCommits": [
       {
-        "sha": "d49bb6c",
-        "message": "O estilo fora do kit pego de verdade: matiz medido no que se pinta, gradiente em imagem, itálico, peso e sombra, glifo sem acusação dupla (#316) (#369)",
-        "date": "2026-12-06T18:16:32Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/d49bb6ce0964109a16814f0b9bdd6714315db30b"
+        "sha": "2cd12c2",
+        "message": "A afirmação cabe até seis linhas, os limiares seguem a escala de 3 px, todo indício de regra do kit abre passe e o pypdf só se lê com uv (decisões do dono sobre a revisão de código, #271) (#380)",
+        "date": "2026-12-07T20:17:07Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/2cd12c2d216ad86e61e6693fcd143d00de70321e"
       },
       {
-        "sha": "97acf19",
-        "message": "O rótulo de gráfico na checagem: o desenhador avisa o que deixou de escrever, a checagem mede o valor sem aviso e a régua chart-labels aponta o que a foto mostra (#328) (#367)",
-        "date": "2026-12-06T18:12:49Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/97acf196e3fb39e45891edcad2087edfc7b7d5e9"
+        "sha": "b220baa",
+        "message": "O erro que o navegador devolve cabe numa linha, e a prova do compose volta a verde (#384)",
+        "date": "2026-12-07T19:07:56Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/b220baae63ca538be4065efdd3cea81e47a229a2"
       },
       {
-        "sha": "b1bafc3",
-        "message": "A entrada do leitor: pypdf sob -I, o .pptx e os gêmeos, a senha e a extensão trocada, o fluxo quebrado, o texto grande e o pipe (#340) (#366)",
-        "date": "2026-12-06T17:47:02Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/b1bafc3af4f9c69dcd74f131f93345240ec1dbc2"
+        "sha": "258f8ef",
+        "message": "O leitor de material, o desenhador e o montador depois da revisão: unidade da escala, pdf em colunas, gráfico novo do pptx, nome e nota que sumiam, figure aninhado, NaN, percentual e campo ignorado (revisão de código do python, #271) (#381)",
+        "date": "2026-12-07T18:19:32Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/258f8efe12f81c4330cae9b6440db23a3418e3da"
       },
       {
-        "sha": "0a0308a",
-        "message": "A colisão em diagrama sem buraco: nó com tag, nome de zona, ponta solta, subcaminhos, losango, anel do hub e a régua node-crowd (#315) (#365)",
-        "date": "2026-12-06T16:00:14Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/0a0308adc89754e7ec6458c4d4747090b83d0022"
+        "sha": "2fd38b0",
+        "message": "A contagem lê o que o kit pinta, a leitura abre passe e a prancha de tipografia diz a escala de hoje (revisão de código do texto, #271) (#379)",
+        "date": "2026-12-07T17:17:59Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/2fd38b0d72c36eeee10bda6a7a260e97d643ee13"
       },
       {
-        "sha": "546930e",
-        "message": "A conferência de fatos: alcance do número, proveniência, paráfrase, lacuna que vaza, contradição entre slides e número de conta (#342) (#364)",
-        "date": "2026-12-06T14:46:31Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/546930e33ca5d7555404aba477539a192c407395"
+        "sha": "7974fc6",
+        "message": "A checagem deixa de acusar o deck pelo que não é dele: o Chrome que cai, o campo de texto, o título com unidade pequena e o srcset embutido (revisão de código do js, #271) (#378)",
+        "date": "2026-12-07T16:42:09Z",
+        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/7974fc6148ab8fd09e4ba12ce0c2d9f9ca2317a7"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-11-30",
-        "count": 6
-      },
       {
         "date": "2026-12-01",
         "count": 0
@@ -71,7 +67,87 @@
       },
       {
         "date": "2026-12-06",
-        "count": 13
+        "count": 18
+      },
+      {
+        "date": "2026-12-07",
+        "count": 9
+      }
+    ]
+  },
+  {
+    "name": "minimal-me",
+    "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
+    "url": "https://github.com/ThiagoPanini/minimal-me",
+    "language": "TypeScript",
+    "technologies": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "pushedAt": "2026-12-07T09:41:58Z",
+    "lastCommits": [
+      {
+        "sha": "f93380e",
+        "message": "build(deps): Bump the npm group with 7 updates (#102)",
+        "date": "2026-12-07T09:41:56Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f93380ec9329f15379b8c42cbea13aa8edcfde2c"
+      },
+      {
+        "sha": "191220b",
+        "message": "build(deps): Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group (#101)",
+        "date": "2026-12-07T09:40:46Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/191220bc8becef27be8bc1f528c5d6b2f5bdf53d"
+      },
+      {
+        "sha": "b7a90cc",
+        "message": "build(deps): Bump nginx/nginx-unprivileged from `fb5a2e7` to `9e56699` in /apps/web (#100)",
+        "date": "2026-12-07T09:39:58Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/b7a90ccfcc7cef0a947524e9e37c8fe2c64f9eb6"
+      },
+      {
+        "sha": "499fe92",
+        "message": "build(deps): Bump node from 24.22.3-trixie-slim to 24.23.0-trixie-slim in /apps/web in the docker group (#99)",
+        "date": "2026-12-07T09:39:49Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/499fe92195f315545cfc8f39d58e8dbe00647d85"
+      },
+      {
+        "sha": "c12975f",
+        "message": "build(deps): Bump minimatch from 11.0.9 to 11.0.10 (#98)",
+        "date": "2026-12-07T06:06:54Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/c12975fcd94f2d419330a6220d4a3a88337d930a"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0
       }
     ]
   },
@@ -86,8 +162,14 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-06T15:56:18Z",
+    "pushedAt": "2026-12-07T00:14:17Z",
     "lastCommits": [
+      {
+        "sha": "db86cc4",
+        "message": "Adiciona o glossário inicial do produto (#1)",
+        "date": "2026-12-06T22:05:37Z",
+        "url": "https://github.com/ThiagoPanini/lowprofile/commit/db86cc43667fdffbd93236696c671912f46e13fe0d4c87cdbd9c37a1ddaacc63"
+      },
       {
         "sha": "cad9495",
         "message": "Configura as skills de engenharia do mattpocock",
@@ -103,10 +185,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-11-30",
-        "count": 0
-      },
-      {
         "date": "2026-12-01",
         "count": 0
       },
@@ -128,85 +206,10 @@
       },
       {
         "date": "2026-12-06",
-        "count": 2
-      }
-    ]
-  },
-  {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
-    "technologies": [
-      "CSS",
-      "Astro"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "front-end",
-      "website"
-    ],
-    "pushedAt": "2026-12-05T18:34:46Z",
-    "lastCommits": [
-      {
-        "sha": "4d928db",
-        "message": "chore(data): daily refresh 2026-12-05",
-        "date": "2026-12-05T18:34:45Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/4d928db6acf8b41237c9a673d397df512395863b"
+        "count": 3
       },
       {
-        "sha": "56a5bc2",
-        "message": "chore(data): daily refresh 2026-12-04",
-        "date": "2026-12-04T18:37:19Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/56a5bc295a8fc4ea009015f0f0d4bfd8a4dcea1a"
-      },
-      {
-        "sha": "5d66813",
-        "message": "chore(data): daily refresh 2026-12-03",
-        "date": "2026-12-03T12:12:52Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/5d668130b2154c1de23b6eabbc9381df5a485bc5"
-      },
-      {
-        "sha": "951b825",
-        "message": "chore(data): daily refresh 2026-12-02",
-        "date": "2026-12-02T07:28:34Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/951b82564779ab821c50a1dd7b31a3651362717b"
-      },
-      {
-        "sha": "112e0b7",
-        "message": "chore(data): daily refresh 2026-11-30",
-        "date": "2026-11-30T23:03:09Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/112e0b73475110ae5c98c1c78e25423a1ee96c7b"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-11-30",
-        "count": 0
-      },
-      {
-        "date": "2026-12-01",
-        "count": 0
-      },
-      {
-        "date": "2026-12-02",
-        "count": 0
-      },
-      {
-        "date": "2026-12-03",
-        "count": 0
-      },
-      {
-        "date": "2026-12-04",
-        "count": 0
-      },
-      {
-        "date": "2026-12-05",
-        "count": 0
-      },
-      {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "count": 0
       }
     ]

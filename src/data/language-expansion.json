@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T18:26:55.962Z",
+  "generatedAt": "2026-12-07T23:30:02.373Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
     "panlabs-skills",
+    "minimal-me",
     "lowprofile",
     "panpan",
-    "minimal-me",
     "stunning-web-pages"
   ],
   "primaryStack": [
@@ -24,23 +24,23 @@
   "topLanguages": [
     {
       "name": "JavaScript",
-      "score": 138.8,
-      "percentage": 37.5
+      "score": 142,
+      "percentage": 38.2
     },
     {
       "name": "TypeScript",
       "score": 116.8,
-      "percentage": 31.5
+      "percentage": 31.4
     },
     {
       "name": "CSS",
-      "score": 50.6,
-      "percentage": 13.7
+      "score": 50.4,
+      "percentage": 13.6
     },
     {
       "name": "HTML",
-      "score": 34.8,
-      "percentage": 9.4
+      "score": 33.3,
+      "percentage": 9
     },
     {
       "name": "Astro",
