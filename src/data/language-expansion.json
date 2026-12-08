@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T23:30:02.373Z",
+  "generatedAt": "2026-12-08T21:40:33.209Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
+    "panpan",
     "panlabs-skills",
     "minimal-me",
     "lowprofile",
-    "panpan",
     "stunning-web-pages"
   ],
   "primaryStack": [
