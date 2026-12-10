@@ -1,10 +1,10 @@
 {
-  "weekStart": "2026-12-01",
-  "weekEnd": "2026-12-07",
-  "generatedAt": "2026-12-08T21:40:31.959Z",
-  "summary": "41 commits, 49 PRs, 33 issues closed across panlabs-skills, lowprofile this week.",
+  "weekStart": "2026-12-03",
+  "weekEnd": "2026-12-09",
+  "generatedAt": "2026-12-10T00:30:42.091Z",
+  "summary": "37 commits, 49 PRs, 33 issues closed across panlabs-skills, lowprofile this week.",
   "stats": {
-    "commits": 41,
+    "commits": 37,
     "reposTouched": [
       "panlabs-skills",
       "lowprofile"
