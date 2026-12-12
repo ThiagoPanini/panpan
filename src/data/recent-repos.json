@@ -14,8 +14,14 @@
       "front-end",
       "website"
     ],
-    "pushedAt": "2026-12-10T00:30:45Z",
+    "pushedAt": "2026-12-11T02:59:16Z",
     "lastCommits": [
+      {
+        "sha": "afd20e7",
+        "message": "chore(data): daily refresh 2026-12-11",
+        "date": "2026-12-11T02:59:14Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/afd20e7daac88622f28447691cfa72d950a13d05"
+      },
       {
         "sha": "e666a8c",
         "message": "chore(data): daily refresh 2026-12-10",
@@ -39,19 +45,9 @@
         "message": "chore(data): daily refresh 2026-12-06",
         "date": "2026-12-06T18:26:55Z",
         "url": "https://github.com/ThiagoPanini/panpan/commit/c8a6f306b631fa98fb47febe20fb159a0bb54b34"
-      },
-      {
-        "sha": "4d928db",
-        "message": "chore(data): daily refresh 2026-12-05",
-        "date": "2026-12-05T18:34:45Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/4d928db6acf8b41237c9a673d397df512395863b"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-05",
-        "count": 0
-      },
       {
         "date": "2026-12-06",
         "count": 0
@@ -74,6 +70,10 @@
       },
       {
         "date": "2026-12-11",
+        "count": 0
+      },
+      {
+        "date": "2026-12-12",
         "count": 0
       }
     ]
@@ -125,10 +125,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-12-05",
-        "count": 7
-      },
-      {
         "date": "2026-12-06",
         "count": 18
       },
@@ -150,6 +146,10 @@
       },
       {
         "date": "2026-12-11",
+        "count": 0
+      },
+      {
+        "date": "2026-12-12",
         "count": 0
       }
     ]
@@ -201,10 +201,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-12-05",
-        "count": 0
-      },
-      {
         "date": "2026-12-06",
         "count": 0
       },
@@ -226,6 +222,10 @@
       },
       {
         "date": "2026-12-11",
+        "count": 0
+      },
+      {
+        "date": "2026-12-12",
         "count": 0
       }
     ]
