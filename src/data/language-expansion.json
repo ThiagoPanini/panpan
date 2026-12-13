@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:59:24.529Z",
+  "generatedAt": "2026-12-13T01:44:07.677Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
