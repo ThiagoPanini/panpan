@@ -1,5 +1,81 @@
 [
   {
+    "name": "minimal-me",
+    "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
+    "url": "https://github.com/ThiagoPanini/minimal-me",
+    "language": "TypeScript",
+    "technologies": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "pushedAt": "2026-12-14T09:39:18Z",
+    "lastCommits": [
+      {
+        "sha": "8cfc14b",
+        "message": "build(deps): Bump the docker group in /apps/web with 2 updates (#103)",
+        "date": "2026-12-14T09:39:16Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/8cfc14bad39679f2e0e045b34632d7e12cddd470"
+      },
+      {
+        "sha": "f93380e",
+        "message": "build(deps): Bump the npm group with 7 updates (#102)",
+        "date": "2026-12-07T09:41:56Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f93380ec9329f15379b8c42cbea13aa8edcfde2c"
+      },
+      {
+        "sha": "191220b",
+        "message": "build(deps): Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group (#101)",
+        "date": "2026-12-07T09:40:46Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/191220bc8becef27be8bc1f528c5d6b2f5bdf53d"
+      },
+      {
+        "sha": "b7a90cc",
+        "message": "build(deps): Bump nginx/nginx-unprivileged from `fb5a2e7` to `9e56699` in /apps/web (#100)",
+        "date": "2026-12-07T09:39:58Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/b7a90ccfcc7cef0a947524e9e37c8fe2c64f9eb6"
+      },
+      {
+        "sha": "499fe92",
+        "message": "build(deps): Bump node from 24.22.3-trixie-slim to 24.23.0-trixie-slim in /apps/web in the docker group (#99)",
+        "date": "2026-12-07T09:39:49Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/499fe92195f315545cfc8f39d58e8dbe00647d85"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-12-09",
+        "count": 0
+      },
+      {
+        "date": "2026-12-10",
+        "count": 0
+      },
+      {
+        "date": "2026-12-11",
+        "count": 0
+      },
+      {
+        "date": "2026-12-12",
+        "count": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 0
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0
+      }
+    ]
+  },
+  {
     "name": "panpan",
     "description": "✨ A personal webpage where you can find relevant technical information about me",
     "url": "https://github.com/ThiagoPanini/panpan",
@@ -14,8 +90,14 @@
       "front-end",
       "website"
     ],
-    "pushedAt": "2026-12-13T01:44:08Z",
+    "pushedAt": "2026-12-14T01:30:37Z",
     "lastCommits": [
+      {
+        "sha": "3490ef3",
+        "message": "chore(data): daily refresh 2026-12-14",
+        "date": "2026-12-14T01:30:35Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/3490ef3d7106d4c2c45f97839420ebd2934353e6"
+      },
       {
         "sha": "e82ade0",
         "message": "chore(data): daily refresh 2026-12-13",
@@ -39,19 +121,9 @@
         "message": "chore(data): daily refresh 2026-12-10",
         "date": "2026-12-10T00:30:43Z",
         "url": "https://github.com/ThiagoPanini/panpan/commit/e666a8cd3cb47f9e628f426a148a4e1f20899abd"
-      },
-      {
-        "sha": "da23395",
-        "message": "chore(data): daily refresh 2026-12-08",
-        "date": "2026-12-08T21:40:33Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/da23395b9e168c63568e1b3df5a89d376aca3104"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-08",
-        "count": 0
-      },
       {
         "date": "2026-12-09",
         "count": 0
@@ -74,6 +146,10 @@
       },
       {
         "date": "2026-12-14",
+        "count": 0
+      },
+      {
+        "date": "2026-12-15",
         "count": 0
       }
     ]
@@ -125,10 +201,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-12-08",
-        "count": 0
-      },
-      {
         "date": "2026-12-09",
         "count": 0
       },
@@ -151,81 +223,9 @@
       {
         "date": "2026-12-14",
         "count": 0
-      }
-    ]
-  },
-  {
-    "name": "minimal-me",
-    "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
-    "url": "https://github.com/ThiagoPanini/minimal-me",
-    "language": "TypeScript",
-    "technologies": [
-      "TypeScript",
-      "JavaScript"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [],
-    "pushedAt": "2026-12-07T09:41:58Z",
-    "lastCommits": [
-      {
-        "sha": "f93380e",
-        "message": "build(deps): Bump the npm group with 7 updates (#102)",
-        "date": "2026-12-07T09:41:56Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f93380ec9329f15379b8c42cbea13aa8edcfde2c"
       },
       {
-        "sha": "191220b",
-        "message": "build(deps): Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group (#101)",
-        "date": "2026-12-07T09:40:46Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/191220bc8becef27be8bc1f528c5d6b2f5bdf53d"
-      },
-      {
-        "sha": "b7a90cc",
-        "message": "build(deps): Bump nginx/nginx-unprivileged from `fb5a2e7` to `9e56699` in /apps/web (#100)",
-        "date": "2026-12-07T09:39:58Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/b7a90ccfcc7cef0a947524e9e37c8fe2c64f9eb6"
-      },
-      {
-        "sha": "499fe92",
-        "message": "build(deps): Bump node from 24.22.3-trixie-slim to 24.23.0-trixie-slim in /apps/web in the docker group (#99)",
-        "date": "2026-12-07T09:39:49Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/499fe92195f315545cfc8f39d58e8dbe00647d85"
-      },
-      {
-        "sha": "c12975f",
-        "message": "build(deps): Bump minimatch from 11.0.9 to 11.0.10 (#98)",
-        "date": "2026-12-07T06:06:54Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/c12975fcd94f2d419330a6220d4a3a88337d930a"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-12-08",
-        "count": 0
-      },
-      {
-        "date": "2026-12-09",
-        "count": 0
-      },
-      {
-        "date": "2026-12-10",
-        "count": 0
-      },
-      {
-        "date": "2026-12-11",
-        "count": 0
-      },
-      {
-        "date": "2026-12-12",
-        "count": 0
-      },
-      {
-        "date": "2026-12-13",
-        "count": 0
-      },
-      {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "count": 0
       }
     ]

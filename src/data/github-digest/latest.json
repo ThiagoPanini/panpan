@@ -1,15 +1,12 @@
 {
-  "weekStart": "2026-12-07",
-  "weekEnd": "2026-12-13",
-  "generatedAt": "2026-12-14T01:30:34.925Z",
-  "summary": "9 commits, 18 PRs, 12 issues closed across panlabs-skills, lowprofile this week.",
+  "weekStart": "2026-12-08",
+  "weekEnd": "2026-12-14",
+  "generatedAt": "2026-12-15T07:14:37.979Z",
+  "summary": "No recorded GitHub activity from 2026-12-08 to 2026-12-14.",
   "stats": {
-    "commits": 9,
-    "reposTouched": [
-      "panlabs-skills",
-      "lowprofile"
-    ],
-    "pullRequests": 18
+    "commits": 0,
+    "reposTouched": [],
+    "pullRequests": 0
   },
   "source": "template"
 }
