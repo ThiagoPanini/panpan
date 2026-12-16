@@ -14,8 +14,14 @@
       "front-end",
       "website"
     ],
-    "pushedAt": "2026-12-15T07:14:41Z",
+    "pushedAt": "2026-12-16T04:37:47Z",
     "lastCommits": [
+      {
+        "sha": "b3167a8",
+        "message": "chore(data): daily refresh 2026-12-16",
+        "date": "2026-12-16T04:37:46Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/b3167a8b6ab6be4784c90dbb0777acc7db9e78db"
+      },
       {
         "sha": "e65584b",
         "message": "chore(data): daily refresh 2026-12-15",
@@ -39,12 +45,6 @@
         "message": "chore(data): daily refresh 2026-12-12",
         "date": "2026-12-12T02:59:24Z",
         "url": "https://github.com/ThiagoPanini/panpan/commit/040a1dd1afc334707fde1b07b9147b5330d2bc85"
-      },
-      {
-        "sha": "afd20e7",
-        "message": "chore(data): daily refresh 2026-12-11",
-        "date": "2026-12-11T02:59:14Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/afd20e7daac88622f28447691cfa72d950a13d05"
       }
     ],
     "commitActivity": [
