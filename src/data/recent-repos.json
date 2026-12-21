@@ -1,84 +1,5 @@
 [
   {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
-    "technologies": [
-      "CSS",
-      "Astro"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "front-end",
-      "website"
-    ],
-    "pushedAt": "2026-12-19T15:18:37Z",
-    "lastCommits": [
-      {
-        "sha": "7b1994c",
-        "message": "chore(data): daily refresh 2026-12-19",
-        "date": "2026-12-19T15:18:35Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/7b1994cf4f67c7e863b1486567df65588e06d2e1"
-      },
-      {
-        "sha": "a582539",
-        "message": "chore(data): daily refresh 2026-12-18",
-        "date": "2026-12-18T16:00:54Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/a58253902ed8d556975a2e0dfd6ca5b37e079e8d"
-      },
-      {
-        "sha": "1de0cac",
-        "message": "chore(data): daily refresh 2026-12-17",
-        "date": "2026-12-17T16:11:58Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/1de0caccff462aa7d74e17c3012b26ef2c031d6e"
-      },
-      {
-        "sha": "eca7617",
-        "message": "chore(data): daily refresh 2026-12-16",
-        "date": "2026-12-16T19:44:58Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/eca7617c528d8ff386bf7e9c5902650a2e297532"
-      },
-      {
-        "sha": "b3167a8",
-        "message": "chore(data): daily refresh 2026-12-16",
-        "date": "2026-12-16T04:37:46Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/b3167a8b6ab6be4784c90dbb0777acc7db9e78db"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-12-14",
-        "count": 0
-      },
-      {
-        "date": "2026-12-15",
-        "count": 0
-      },
-      {
-        "date": "2026-12-16",
-        "count": 0
-      },
-      {
-        "date": "2026-12-17",
-        "count": 0
-      },
-      {
-        "date": "2026-12-18",
-        "count": 0
-      },
-      {
-        "date": "2026-12-19",
-        "count": 0
-      },
-      {
-        "date": "2026-12-20",
-        "count": 0
-      }
-    ]
-  },
-  {
     "name": "minimal-me",
     "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
     "url": "https://github.com/ThiagoPanini/minimal-me",
@@ -90,8 +11,14 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-14T09:39:18Z",
+    "pushedAt": "2026-12-21T09:37:19Z",
     "lastCommits": [
+      {
+        "sha": "f59aa2b",
+        "message": "build(deps): Bump nginx/nginx-unprivileged from `9a8911e` to `41186d0` in /apps/web (#105)",
+        "date": "2026-12-21T09:37:17Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f59aa2b3d8aeea2c5be27e5882d1f02b83e7be4d"
+      },
       {
         "sha": "8cfc14b",
         "message": "build(deps): Bump the docker group in /apps/web with 2 updates (#103)",
@@ -115,19 +42,9 @@
         "message": "build(deps): Bump nginx/nginx-unprivileged from `fb5a2e7` to `9e56699` in /apps/web (#100)",
         "date": "2026-12-07T09:39:58Z",
         "url": "https://github.com/ThiagoPanini/minimal-me/commit/b7a90ccfcc7cef0a947524e9e37c8fe2c64f9eb6"
-      },
-      {
-        "sha": "499fe92",
-        "message": "build(deps): Bump node from 24.22.3-trixie-slim to 24.23.0-trixie-slim in /apps/web in the docker group (#99)",
-        "date": "2026-12-07T09:39:49Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/499fe92195f315545cfc8f39d58e8dbe00647d85"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-14",
-        "count": 0
-      },
       {
         "date": "2026-12-15",
         "count": 0
@@ -150,6 +67,89 @@
       },
       {
         "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0
+      }
+    ]
+  },
+  {
+    "name": "panpan",
+    "description": "✨ A personal webpage where you can find relevant technical information about me",
+    "url": "https://github.com/ThiagoPanini/panpan",
+    "language": "CSS",
+    "technologies": [
+      "CSS",
+      "Astro"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "front-end",
+      "website"
+    ],
+    "pushedAt": "2026-12-20T15:30:15Z",
+    "lastCommits": [
+      {
+        "sha": "90e388e",
+        "message": "chore(data): daily refresh 2026-12-20",
+        "date": "2026-12-20T15:30:13Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/90e388e492eb3a31822bbcf0138f01e6b7541768"
+      },
+      {
+        "sha": "7b1994c",
+        "message": "chore(data): daily refresh 2026-12-19",
+        "date": "2026-12-19T15:18:35Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/7b1994cf4f67c7e863b1486567df65588e06d2e1"
+      },
+      {
+        "sha": "a582539",
+        "message": "chore(data): daily refresh 2026-12-18",
+        "date": "2026-12-18T16:00:54Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/a58253902ed8d556975a2e0dfd6ca5b37e079e8d"
+      },
+      {
+        "sha": "1de0cac",
+        "message": "chore(data): daily refresh 2026-12-17",
+        "date": "2026-12-17T16:11:58Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/1de0caccff462aa7d74e17c3012b26ef2c031d6e"
+      },
+      {
+        "sha": "eca7617",
+        "message": "chore(data): daily refresh 2026-12-16",
+        "date": "2026-12-16T19:44:58Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/eca7617c528d8ff386bf7e9c5902650a2e297532"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-12-15",
+        "count": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
         "count": 0
       }
     ]
@@ -201,10 +201,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-12-14",
-        "count": 0
-      },
-      {
         "date": "2026-12-15",
         "count": 0
       },
@@ -226,6 +222,10 @@
       },
       {
         "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
         "count": 0
       }
     ]
