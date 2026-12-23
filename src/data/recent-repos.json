@@ -1,57 +1,53 @@
 [
   {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
+    "name": "tfbox",
+    "description": "📦 A collection of production-ready Terraform modules focused on AWS environments",
+    "url": "https://github.com/ThiagoPanini/tfbox",
+    "language": "TypeScript",
     "technologies": [
-      "CSS",
-      "Astro"
+      "TypeScript",
+      "HCL"
     ],
     "stars": 0,
     "forks": 0,
     "topics": [
-      "front-end",
-      "website"
+      "aws",
+      "terraform"
     ],
-    "pushedAt": "2026-12-21T19:38:28Z",
+    "pushedAt": "2026-12-23T14:44:05Z",
     "lastCommits": [
       {
-        "sha": "36da101",
-        "message": "chore(data): daily refresh 2026-12-21",
-        "date": "2026-12-21T19:38:26Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/36da101c08d84d5e0699ea7cfc002c4e58a56303"
+        "sha": "8135bba",
+        "message": "chore: retira o pr-checks que chamava a CI compartilhada [skip ci]",
+        "date": "2026-12-23T14:42:29Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/8135bba01b814f2ac18a5b321f279ac1f71bab57"
       },
       {
-        "sha": "90e388e",
-        "message": "chore(data): daily refresh 2026-12-20",
-        "date": "2026-12-20T15:30:13Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/90e388e492eb3a31822bbcf0138f01e6b7541768"
+        "sha": "65cbbbf",
+        "message": "chore: retira os arquivos de agente do repositório",
+        "date": "2026-12-23T14:38:32Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/65cbbbf19d14274f7269b6e6bb2facd95e40dafe"
       },
       {
-        "sha": "7b1994c",
-        "message": "chore(data): daily refresh 2026-12-19",
-        "date": "2026-12-19T15:18:35Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/7b1994cf4f67c7e863b1486567df65588e06d2e1"
+        "sha": "7486a50",
+        "message": "chore: o tfbox conforme, do portão local ao contrato de status check (#97)",
+        "date": "2026-07-28T19:48:51Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/7486a50a954a46d464bcb373b1b0fb97d7f2c525"
       },
       {
-        "sha": "a582539",
-        "message": "chore(data): daily refresh 2026-12-18",
-        "date": "2026-12-18T16:00:54Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/a58253902ed8d556975a2e0dfd6ca5b37e079e8d"
+        "sha": "0ffff2f",
+        "message": "chore: adota protocolo global de economia de contexto (#88)",
+        "date": "2026-07-23T13:27:56Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/0ffff2f2fddcfe77a980f9bfeb4501d0f92def26"
       },
       {
-        "sha": "1de0cac",
-        "message": "chore(data): daily refresh 2026-12-17",
-        "date": "2026-12-17T16:11:58Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/1de0caccff462aa7d74e17c3012b26ef2c031d6e"
+        "sha": "02b1d5a",
+        "message": "chore(deps-dev): bump vitest from 1.6.1 to 4.1.5 in /web (#57)",
+        "date": "2026-04-23T13:39:22Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/02b1d5ab8d0c3b8c920f744f4d16eeee9f809d30"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-16",
-        "count": 0
-      },
       {
         "date": "2026-12-17",
         "count": 0
@@ -75,59 +71,145 @@
       {
         "date": "2026-12-22",
         "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 2
       }
     ]
   },
   {
-    "name": "minimal-me",
-    "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
-    "url": "https://github.com/ThiagoPanini/minimal-me",
+    "name": "ethitorial",
+    "description": "🎓 Editorial de aprendizados pessoais materializados em conhecimento",
+    "url": "https://github.com/ThiagoPanini/ethitorial",
+    "language": "MDX",
+    "technologies": [
+      "MDX",
+      "TypeScript"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "docker",
+      "fastapi",
+      "nextjs",
+      "postgresql",
+      "python"
+    ],
+    "pushedAt": "2026-12-23T14:41:28Z",
+    "lastCommits": [
+      {
+        "sha": "30aea54",
+        "message": "chore: retira as instruções do Copilot [skip ci]",
+        "date": "2026-12-23T14:41:23Z",
+        "url": "https://github.com/ThiagoPanini/ethitorial/commit/30aea54928ae5978cc60657492d7d37aec58db73"
+      },
+      {
+        "sha": "b84414c",
+        "message": "chore: retira o padrão panlabs do repositório [skip ci]",
+        "date": "2026-12-23T14:38:24Z",
+        "url": "https://github.com/ThiagoPanini/ethitorial/commit/b84414c01180fc4e8d8b7019fdba3d42fc8477d4"
+      },
+      {
+        "sha": "3a97571",
+        "message": "fix: o namespace do registry derivado do dono, e não cravado (#162)",
+        "date": "2026-07-28T23:18:53Z",
+        "url": "https://github.com/ThiagoPanini/ethitorial/commit/3a975710834eafd844dc12eae80ff4986da96cd9"
+      },
+      {
+        "sha": "38b4ea2",
+        "message": "chore: o retrofit de conformidade, do equipamento des-vendorizado à CI referenciada (#161)",
+        "date": "2026-07-28T19:52:10Z",
+        "url": "https://github.com/ThiagoPanini/ethitorial/commit/38b4ea2070aa85fa4206c4c8b6b5fb45d2def330"
+      },
+      {
+        "sha": "94a7fcb",
+        "message": "docs(content): notas dos Dias 02 e 03 do AI Coding for Real Engineers (#154)",
+        "date": "2026-06-26T18:37:00Z",
+        "url": "https://github.com/ThiagoPanini/ethitorial/commit/94a7fcbb24ff5f1faf64e388662f431dfcbaeae9"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-12-17",
+        "count": 0
+      },
+      {
+        "date": "2026-12-18",
+        "count": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0
+      },
+      {
+        "date": "2026-12-22",
+        "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "name": "panlabs",
+    "description": "🧪 A vitrine panlabs.tech: o site das soluções que passaram no gatilho de avaliação",
+    "url": "https://github.com/ThiagoPanini/panlabs",
     "language": "TypeScript",
     "technologies": [
       "TypeScript",
-      "JavaScript"
+      "CSS"
     ],
     "stars": 0,
     "forks": 0,
-    "topics": [],
-    "pushedAt": "2026-12-21T09:37:19Z",
+    "topics": [
+      "docker",
+      "nextjs",
+      "typescript"
+    ],
+    "pushedAt": "2026-12-23T14:38:39Z",
     "lastCommits": [
       {
-        "sha": "f59aa2b",
-        "message": "build(deps): Bump nginx/nginx-unprivileged from `9a8911e` to `41186d0` in /apps/web (#105)",
-        "date": "2026-12-21T09:37:17Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f59aa2b3d8aeea2c5be27e5882d1f02b83e7be4d"
+        "sha": "fe017a3",
+        "message": "chore: retira o padrão panlabs do repositório [skip ci]",
+        "date": "2026-12-23T14:38:34Z",
+        "url": "https://github.com/ThiagoPanini/panlabs/commit/fe017a38b86e6fe352401b07667b2b766d6f86c9"
       },
       {
-        "sha": "8cfc14b",
-        "message": "build(deps): Bump the docker group in /apps/web with 2 updates (#103)",
-        "date": "2026-12-14T09:39:16Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/8cfc14bad39679f2e0e045b34632d7e12cddd470"
+        "sha": "c7d96d7",
+        "message": "chore: o retrofit de anatomia, do equipamento vendorizado ao layout de monorepo (#77)",
+        "date": "2026-07-27T23:39:37Z",
+        "url": "https://github.com/ThiagoPanini/panlabs/commit/c7d96d7006750a119fa84959f810a6b9042815ee"
       },
       {
-        "sha": "f93380e",
-        "message": "build(deps): Bump the npm group with 7 updates (#102)",
-        "date": "2026-12-07T09:41:56Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f93380ec9329f15379b8c42cbea13aa8edcfde2c"
+        "sha": "8f361c6",
+        "message": "feat: linka o rodapé de volta para a org no GitHub (#74)",
+        "date": "2026-07-24T21:47:11Z",
+        "url": "https://github.com/ThiagoPanini/panlabs/commit/8f361c6b87fd132bc4a9d18db1ad5cf46c0f42df"
       },
       {
-        "sha": "191220b",
-        "message": "build(deps): Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group (#101)",
-        "date": "2026-12-07T09:40:46Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/191220bc8becef27be8bc1f528c5d6b2f5bdf53d"
+        "sha": "1b37872",
+        "message": "chore: adota protocolo global de economia de contexto (#67)",
+        "date": "2026-07-23T13:27:41Z",
+        "url": "https://github.com/ThiagoPanini/panlabs/commit/1b378728f471c14b402dcf4022a205267084e371"
       },
       {
-        "sha": "b7a90cc",
-        "message": "build(deps): Bump nginx/nginx-unprivileged from `fb5a2e7` to `9e56699` in /apps/web (#100)",
-        "date": "2026-12-07T09:39:58Z",
-        "url": "https://github.com/ThiagoPanini/minimal-me/commit/b7a90ccfcc7cef0a947524e9e37c8fe2c64f9eb6"
+        "sha": "de9ff56",
+        "message": "docs(agents): wayfinding operations no doc do issue tracker (#57)",
+        "date": "2026-07-20T23:16:47Z",
+        "url": "https://github.com/ThiagoPanini/panlabs/commit/de9ff566b3b7c92b6c81deef53ef11709b72286d"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-16",
-        "count": 0
-      },
       {
         "date": "2026-12-17",
         "count": 0
@@ -151,82 +233,10 @@
       {
         "date": "2026-12-22",
         "count": 0
-      }
-    ]
-  },
-  {
-    "name": "panlabs-skills",
-    "description": "🪚 My AI skills toolbox",
-    "url": "https://github.com/ThiagoPanini/panlabs-skills",
-    "language": "JavaScript",
-    "technologies": [
-      "JavaScript",
-      "Python"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [],
-    "pushedAt": "2026-12-07T20:17:14Z",
-    "lastCommits": [
-      {
-        "sha": "2cd12c2",
-        "message": "A afirmação cabe até seis linhas, os limiares seguem a escala de 3 px, todo indício de regra do kit abre passe e o pypdf só se lê com uv (decisões do dono sobre a revisão de código, #271) (#380)",
-        "date": "2026-12-07T20:17:07Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/2cd12c2d216ad86e61e6693fcd143d00de70321e"
       },
       {
-        "sha": "b220baa",
-        "message": "O erro que o navegador devolve cabe numa linha, e a prova do compose volta a verde (#384)",
-        "date": "2026-12-07T19:07:56Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/b220baae63ca538be4065efdd3cea81e47a229a2"
-      },
-      {
-        "sha": "258f8ef",
-        "message": "O leitor de material, o desenhador e o montador depois da revisão: unidade da escala, pdf em colunas, gráfico novo do pptx, nome e nota que sumiam, figure aninhado, NaN, percentual e campo ignorado (revisão de código do python, #271) (#381)",
-        "date": "2026-12-07T18:19:32Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/258f8efe12f81c4330cae9b6440db23a3418e3da"
-      },
-      {
-        "sha": "2fd38b0",
-        "message": "A contagem lê o que o kit pinta, a leitura abre passe e a prancha de tipografia diz a escala de hoje (revisão de código do texto, #271) (#379)",
-        "date": "2026-12-07T17:17:59Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/2fd38b0d72c36eeee10bda6a7a260e97d643ee13"
-      },
-      {
-        "sha": "7974fc6",
-        "message": "A checagem deixa de acusar o deck pelo que não é dele: o Chrome que cai, o campo de texto, o título com unidade pequena e o srcset embutido (revisão de código do js, #271) (#378)",
-        "date": "2026-12-07T16:42:09Z",
-        "url": "https://github.com/ThiagoPanini/panlabs-skills/commit/7974fc6148ab8fd09e4ba12ce0c2d9f9ca2317a7"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-12-16",
-        "count": 0
-      },
-      {
-        "date": "2026-12-17",
-        "count": 0
-      },
-      {
-        "date": "2026-12-18",
-        "count": 0
-      },
-      {
-        "date": "2026-12-19",
-        "count": 0
-      },
-      {
-        "date": "2026-12-20",
-        "count": 0
-      },
-      {
-        "date": "2026-12-21",
-        "count": 0
-      },
-      {
-        "date": "2026-12-22",
-        "count": 0
+        "date": "2026-12-23",
+        "count": 1
       }
     ]
   }

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T17:20:56.454Z",
+  "generatedAt": "2026-12-23T16:58:37.163Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
-    "panpan",
-    "minimal-me",
-    "panlabs-skills",
-    "lowprofile",
-    "stunning-web-pages"
+    "tfbox",
+    "ethitorial",
+    "panlabs",
+    "travelmanager",
+    "life-under-control"
   ],
   "primaryStack": [
     "Python",
@@ -23,29 +23,29 @@
   ],
   "topLanguages": [
     {
-      "name": "JavaScript",
-      "score": 142,
-      "percentage": 38.2
-    },
-    {
       "name": "TypeScript",
-      "score": 116.8,
-      "percentage": 31.4
+      "score": 271.7,
+      "percentage": 72.7
     },
     {
       "name": "CSS",
-      "score": 50.4,
-      "percentage": 13.6
+      "score": 55.1,
+      "percentage": 14.7
     },
     {
-      "name": "HTML",
-      "score": 33.3,
-      "percentage": 9
+      "name": "MDX",
+      "score": 40.2,
+      "percentage": 10.8
     },
     {
-      "name": "Astro",
-      "score": 29.3,
-      "percentage": 7.9
+      "name": "Dockerfile",
+      "score": 4,
+      "percentage": 1.1
+    },
+    {
+      "name": "JavaScript",
+      "score": 2.6,
+      "percentage": 0.7
     }
   ]
 }
