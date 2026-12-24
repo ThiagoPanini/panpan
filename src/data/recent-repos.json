@@ -1,57 +1,130 @@
 [
   {
-    "name": "tfbox",
-    "description": "📦 A collection of production-ready Terraform modules focused on AWS environments",
-    "url": "https://github.com/ThiagoPanini/tfbox",
-    "language": "TypeScript",
+    "name": "pandora",
+    "description": "Modelo de repositório para organização e criação de pacotes Python",
+    "url": "https://github.com/ThiagoPanini/pandora",
+    "language": "Python",
     "technologies": [
-      "TypeScript",
+      "Python"
+    ],
+    "stars": 1,
+    "forks": 1,
+    "topics": [],
+    "pushedAt": "2026-12-24T02:31:37Z",
+    "lastCommits": [
+      {
+        "sha": "9cb608b",
+        "message": "docs: ajustando descrição do site da documentação",
+        "date": "2023-03-06T16:34:25Z",
+        "url": "https://github.com/ThiagoPanini/pandora/commit/9cb608b6d30da4eb32313387dca6ffea57f8c7cd"
+      },
+      {
+        "sha": "cf50e02",
+        "message": "chore: eliminando páginas não utilizadas",
+        "date": "2023-03-03T20:46:50Z",
+        "url": "https://github.com/ThiagoPanini/pandora/commit/cf50e027978527d6c2721f0eb32b353c8c7f90ce"
+      },
+      {
+        "sha": "6e8227b",
+        "message": "docs: atualizando badge do readthedocs",
+        "date": "2023-03-03T20:43:01Z",
+        "url": "https://github.com/ThiagoPanini/pandora/commit/6e8227bd12e908b75381ad981cfaf276e94a904b"
+      },
+      {
+        "sha": "e6a5f36",
+        "message": "docs: atualizando links da doc no readthedocs",
+        "date": "2023-03-03T02:36:50Z",
+        "url": "https://github.com/ThiagoPanini/pandora/commit/e6a5f36c6fd031b64699ddfffb1bb7de9861ad7a"
+      },
+      {
+        "sha": "0b57fe3",
+        "message": "docs: corrigindo rotas na doc e aprimorando detalhes",
+        "date": "2023-03-03T00:49:00Z",
+        "url": "https://github.com/ThiagoPanini/pandora/commit/0b57fe351f8dbeabcf7d6c9834fbf9db0bcbc41d"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-12-18",
+        "count": 0
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0
+      },
+      {
+        "date": "2026-12-22",
+        "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 0
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0
+      }
+    ]
+  },
+  {
+    "name": "datadelivery",
+    "description": "Um módulo Terraform open source capaz de proporcionar um toolkit completo de infraestrutura para que usuários iniciem suas respectivas jornadas de exploração em serviços de Analytics na AWS.",
+    "url": "https://github.com/ThiagoPanini/datadelivery",
+    "language": "HCL",
+    "technologies": [
       "HCL"
     ],
-    "stars": 0,
-    "forks": 0,
+    "stars": 4,
+    "forks": 1,
     "topics": [
+      "analytics",
+      "athena",
       "aws",
-      "terraform"
+      "catalog",
+      "crawler"
     ],
-    "pushedAt": "2026-12-23T14:44:05Z",
+    "pushedAt": "2026-12-24T02:31:37Z",
     "lastCommits": [
       {
-        "sha": "8135bba",
-        "message": "chore: retira o pr-checks que chamava a CI compartilhada [skip ci]",
-        "date": "2026-12-23T14:42:29Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/8135bba01b814f2ac18a5b321f279ac1f71bab57"
+        "sha": "3186c86",
+        "message": "Merge pull request #18 from ThiagoPanini/v1.0.x",
+        "date": "2024-08-13T14:37:58Z",
+        "url": "https://github.com/ThiagoPanini/datadelivery/commit/3186c86456a16cb8f8d4d537f764d919602f09ff"
       },
       {
-        "sha": "65cbbbf",
-        "message": "chore: retira os arquivos de agente do repositório",
-        "date": "2026-12-23T14:38:32Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/65cbbbf19d14274f7269b6e6bb2facd95e40dafe"
+        "sha": "0bf6996",
+        "message": "docs: aprimorando documentação e ajustando referências de links e assets",
+        "date": "2024-08-13T14:17:54Z",
+        "url": "https://github.com/ThiagoPanini/datadelivery/commit/0bf69968c0201aa8671a86deafb15428a6988f18"
       },
       {
-        "sha": "7486a50",
-        "message": "chore: o tfbox conforme, do portão local ao contrato de status check (#97)",
-        "date": "2026-07-28T19:48:51Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/7486a50a954a46d464bcb373b1b0fb97d7f2c525"
+        "sha": "8754a65",
+        "message": "docs: atualizando README do repositório",
+        "date": "2024-08-13T14:17:27Z",
+        "url": "https://github.com/ThiagoPanini/datadelivery/commit/8754a6555cb11d9a2340088abb0faf456d215bb9"
       },
       {
-        "sha": "0ffff2f",
-        "message": "chore: adota protocolo global de economia de contexto (#88)",
-        "date": "2026-07-23T13:27:56Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/0ffff2f2fddcfe77a980f9bfeb4501d0f92def26"
+        "sha": "9205331",
+        "message": "docs: atualizando documentação e organizando repositório",
+        "date": "2024-08-10T01:55:41Z",
+        "url": "https://github.com/ThiagoPanini/datadelivery/commit/9205331aa4cd11b4e0d0ad8909afb667ce0d54b8"
       },
       {
-        "sha": "02b1d5a",
-        "message": "chore(deps-dev): bump vitest from 1.6.1 to 4.1.5 in /web (#57)",
-        "date": "2026-04-23T13:39:22Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/02b1d5ab8d0c3b8c920f744f4d16eeee9f809d30"
+        "sha": "bfc877f",
+        "message": "fix: alteração de nomes de diretórios para melhor organização",
+        "date": "2024-08-08T14:20:19Z",
+        "url": "https://github.com/ThiagoPanini/datadelivery/commit/bfc877f186d4bf0a759c123cace475d588a57af1"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-17",
-        "count": 0
-      },
       {
         "date": "2026-12-18",
         "count": 0
@@ -74,66 +147,63 @@
       },
       {
         "date": "2026-12-23",
-        "count": 2
+        "count": 0
+      },
+      {
+        "date": "2026-12-24",
+        "count": 0
       }
     ]
   },
   {
-    "name": "ethitorial",
-    "description": "🎓 Editorial de aprendizados pessoais materializados em conhecimento",
-    "url": "https://github.com/ThiagoPanini/ethitorial",
-    "language": "MDX",
+    "name": "panpan",
+    "description": "✨ A personal webpage where you can find relevant technical information about me",
+    "url": "https://github.com/ThiagoPanini/panpan",
+    "language": "CSS",
     "technologies": [
-      "MDX",
-      "TypeScript"
+      "CSS",
+      "Astro"
     ],
     "stars": 0,
     "forks": 0,
     "topics": [
-      "docker",
-      "fastapi",
-      "nextjs",
-      "postgresql",
-      "python"
+      "front-end",
+      "website"
     ],
-    "pushedAt": "2026-12-23T14:41:28Z",
+    "pushedAt": "2026-12-24T02:31:37Z",
     "lastCommits": [
       {
-        "sha": "30aea54",
-        "message": "chore: retira as instruções do Copilot [skip ci]",
-        "date": "2026-12-23T14:41:23Z",
-        "url": "https://github.com/ThiagoPanini/ethitorial/commit/30aea54928ae5978cc60657492d7d37aec58db73"
+        "sha": "c029a22",
+        "message": "chore(data): daily refresh 2026-12-23",
+        "date": "2026-12-23T16:58:37Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/c029a22e01a42d6f4a7ef106964841df3c24148e"
       },
       {
-        "sha": "b84414c",
-        "message": "chore: retira o padrão panlabs do repositório [skip ci]",
-        "date": "2026-12-23T14:38:24Z",
-        "url": "https://github.com/ThiagoPanini/ethitorial/commit/b84414c01180fc4e8d8b7019fdba3d42fc8477d4"
+        "sha": "a1fbbcc",
+        "message": "chore(data): daily refresh 2026-12-22",
+        "date": "2026-12-22T17:20:56Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/a1fbbcc0a4495ac8c716f634ddbccecbc8fd49fe"
       },
       {
-        "sha": "3a97571",
-        "message": "fix: o namespace do registry derivado do dono, e não cravado (#162)",
-        "date": "2026-07-28T23:18:53Z",
-        "url": "https://github.com/ThiagoPanini/ethitorial/commit/3a975710834eafd844dc12eae80ff4986da96cd9"
+        "sha": "36da101",
+        "message": "chore(data): daily refresh 2026-12-21",
+        "date": "2026-12-21T19:38:26Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/36da101c08d84d5e0699ea7cfc002c4e58a56303"
       },
       {
-        "sha": "38b4ea2",
-        "message": "chore: o retrofit de conformidade, do equipamento des-vendorizado à CI referenciada (#161)",
-        "date": "2026-07-28T19:52:10Z",
-        "url": "https://github.com/ThiagoPanini/ethitorial/commit/38b4ea2070aa85fa4206c4c8b6b5fb45d2def330"
+        "sha": "90e388e",
+        "message": "chore(data): daily refresh 2026-12-20",
+        "date": "2026-12-20T15:30:13Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/90e388e492eb3a31822bbcf0138f01e6b7541768"
       },
       {
-        "sha": "94a7fcb",
-        "message": "docs(content): notas dos Dias 02 e 03 do AI Coding for Real Engineers (#154)",
-        "date": "2026-06-26T18:37:00Z",
-        "url": "https://github.com/ThiagoPanini/ethitorial/commit/94a7fcbb24ff5f1faf64e388662f431dfcbaeae9"
+        "sha": "7b1994c",
+        "message": "chore(data): daily refresh 2026-12-19",
+        "date": "2026-12-19T15:18:35Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/7b1994cf4f67c7e863b1486567df65588e06d2e1"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-17",
-        "count": 0
-      },
       {
         "date": "2026-12-18",
         "count": 0
@@ -156,87 +226,11 @@
       },
       {
         "date": "2026-12-23",
-        "count": 2
-      }
-    ]
-  },
-  {
-    "name": "panlabs",
-    "description": "🧪 A vitrine panlabs.tech: o site das soluções que passaram no gatilho de avaliação",
-    "url": "https://github.com/ThiagoPanini/panlabs",
-    "language": "TypeScript",
-    "technologies": [
-      "TypeScript",
-      "CSS"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "docker",
-      "nextjs",
-      "typescript"
-    ],
-    "pushedAt": "2026-12-23T14:38:39Z",
-    "lastCommits": [
-      {
-        "sha": "fe017a3",
-        "message": "chore: retira o padrão panlabs do repositório [skip ci]",
-        "date": "2026-12-23T14:38:34Z",
-        "url": "https://github.com/ThiagoPanini/panlabs/commit/fe017a38b86e6fe352401b07667b2b766d6f86c9"
-      },
-      {
-        "sha": "c7d96d7",
-        "message": "chore: o retrofit de anatomia, do equipamento vendorizado ao layout de monorepo (#77)",
-        "date": "2026-07-27T23:39:37Z",
-        "url": "https://github.com/ThiagoPanini/panlabs/commit/c7d96d7006750a119fa84959f810a6b9042815ee"
-      },
-      {
-        "sha": "8f361c6",
-        "message": "feat: linka o rodapé de volta para a org no GitHub (#74)",
-        "date": "2026-07-24T21:47:11Z",
-        "url": "https://github.com/ThiagoPanini/panlabs/commit/8f361c6b87fd132bc4a9d18db1ad5cf46c0f42df"
-      },
-      {
-        "sha": "1b37872",
-        "message": "chore: adota protocolo global de economia de contexto (#67)",
-        "date": "2026-07-23T13:27:41Z",
-        "url": "https://github.com/ThiagoPanini/panlabs/commit/1b378728f471c14b402dcf4022a205267084e371"
-      },
-      {
-        "sha": "de9ff56",
-        "message": "docs(agents): wayfinding operations no doc do issue tracker (#57)",
-        "date": "2026-07-20T23:16:47Z",
-        "url": "https://github.com/ThiagoPanini/panlabs/commit/de9ff566b3b7c92b6c81deef53ef11709b72286d"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-12-17",
         "count": 0
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-24",
         "count": 0
-      },
-      {
-        "date": "2026-12-19",
-        "count": 0
-      },
-      {
-        "date": "2026-12-20",
-        "count": 0
-      },
-      {
-        "date": "2026-12-21",
-        "count": 0
-      },
-      {
-        "date": "2026-12-22",
-        "count": 0
-      },
-      {
-        "date": "2026-12-23",
-        "count": 1
       }
     ]
   }

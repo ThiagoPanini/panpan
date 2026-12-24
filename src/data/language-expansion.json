@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T16:58:37.163Z",
+  "generatedAt": "2026-12-24T16:58:30.158Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
-    "tfbox",
-    "ethitorial",
-    "panlabs",
-    "travelmanager",
-    "life-under-control"
+    "pandora",
+    "datadelivery",
+    "panpan",
+    "nbaflow",
+    "sentimentor"
   ],
   "primaryStack": [
     "Python",
@@ -23,29 +23,29 @@
   ],
   "topLanguages": [
     {
-      "name": "TypeScript",
-      "score": 271.7,
-      "percentage": 72.7
-    },
-    {
       "name": "CSS",
-      "score": 55.1,
-      "percentage": 14.7
+      "score": 35,
+      "percentage": 34.7
     },
     {
-      "name": "MDX",
-      "score": 40.2,
-      "percentage": 10.8
-    },
-    {
-      "name": "Dockerfile",
-      "score": 4,
-      "percentage": 1.1
+      "name": "Astro",
+      "score": 29.3,
+      "percentage": 29
     },
     {
       "name": "JavaScript",
-      "score": 2.6,
-      "percentage": 0.7
+      "score": 19.6,
+      "percentage": 19.4
+    },
+    {
+      "name": "TypeScript",
+      "score": 16,
+      "percentage": 15.8
+    },
+    {
+      "name": "Makefile",
+      "score": 1.1,
+      "percentage": 1.1
     }
   ]
 }
