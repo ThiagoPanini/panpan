@@ -1,16 +1,23 @@
 {
-  "weekStart": "2026-12-17",
-  "weekEnd": "2026-12-23",
-  "generatedAt": "2026-12-24T16:58:29.023Z",
-  "summary": "5 commits, 1 PR, 12 issues closed across ethitorial, life-under-control, tfbox this week.",
+  "weekStart": "2026-12-18",
+  "weekEnd": "2026-12-24",
+  "generatedAt": "2026-12-25T16:58:58.321Z",
+  "summary": "100 commits, 6 PRs, 38 issues closed across datadelivery, callisto, filescope this week.",
   "stats": {
-    "commits": 5,
+    "commits": 100,
     "reposTouched": [
+      "datadelivery",
+      "callisto",
+      "filescope",
+      "tfbox",
+      "skills",
+      "pynvest",
       "ethitorial",
       "life-under-control",
-      "tfbox"
+      "pynvest-tools",
+      "brazilian-stocks"
     ],
-    "pullRequests": 1
+    "pullRequests": 6
   },
   "source": "template"
 }

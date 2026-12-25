@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T16:58:30.158Z",
+  "generatedAt": "2026-12-25T16:58:59.297Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
-    "pandora",
-    "datadelivery",
+    "tfbox",
+    "skills",
     "panpan",
-    "nbaflow",
-    "sentimentor"
+    "pandora",
+    "datadelivery"
   ],
   "primaryStack": [
     "Python",
@@ -23,29 +23,29 @@
   ],
   "topLanguages": [
     {
+      "name": "JavaScript",
+      "score": 81.4,
+      "percentage": 42.3
+    },
+    {
       "name": "CSS",
-      "score": 35,
-      "percentage": 34.7
+      "score": 36.7,
+      "percentage": 19.1
     },
     {
       "name": "Astro",
       "score": 29.3,
-      "percentage": 29
+      "percentage": 15.2
     },
     {
-      "name": "JavaScript",
-      "score": 19.6,
-      "percentage": 19.4
+      "name": "Shell",
+      "score": 29,
+      "percentage": 15.1
     },
     {
       "name": "TypeScript",
       "score": 16,
-      "percentage": 15.8
-    },
-    {
-      "name": "Makefile",
-      "score": 1.1,
-      "percentage": 1.1
+      "percentage": 8.3
     }
   ]
 }

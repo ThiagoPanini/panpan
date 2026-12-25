@@ -1,53 +1,53 @@
 [
   {
-    "name": "pandora",
-    "description": "Modelo de repositório para organização e criação de pacotes Python",
-    "url": "https://github.com/ThiagoPanini/pandora",
-    "language": "Python",
+    "name": "tfbox",
+    "description": "📦 A collection of production-ready Terraform modules focused on AWS environments",
+    "url": "https://github.com/ThiagoPanini/tfbox",
+    "language": "HCL",
     "technologies": [
+      "HCL",
       "Python"
     ],
-    "stars": 1,
-    "forks": 1,
-    "topics": [],
-    "pushedAt": "2026-12-24T02:31:37Z",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "aws",
+      "terraform"
+    ],
+    "pushedAt": "2026-12-24T23:10:52Z",
     "lastCommits": [
       {
-        "sha": "9cb608b",
-        "message": "docs: ajustando descrição do site da documentação",
-        "date": "2023-03-06T16:34:25Z",
-        "url": "https://github.com/ThiagoPanini/pandora/commit/9cb608b6d30da4eb32313387dca6ffea57f8c7cd"
+        "sha": "0318668",
+        "message": "ci: confere a política do papel de teste e tira os atritos achados na retrospectiva (#165)",
+        "date": "2026-12-24T23:10:50Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/03186685f79fc3b346342ac62bb828b3eb5fa9ba"
       },
       {
-        "sha": "cf50e02",
-        "message": "chore: eliminando páginas não utilizadas",
-        "date": "2023-03-03T20:46:50Z",
-        "url": "https://github.com/ThiagoPanini/pandora/commit/cf50e027978527d6c2721f0eb32b353c8c7f90ce"
+        "sha": "feb1d1f",
+        "message": "feat: acrescenta o módulo ecs-cluster, com o papel de teste e a limpeza que o provam (#164)",
+        "date": "2026-12-24T22:32:31Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/feb1d1feabb7e05c04093f9e4b3f70468280ec78"
       },
       {
-        "sha": "6e8227b",
-        "message": "docs: atualizando badge do readthedocs",
-        "date": "2023-03-03T20:43:01Z",
-        "url": "https://github.com/ThiagoPanini/pandora/commit/6e8227bd12e908b75381ad981cfaf276e94a904b"
+        "sha": "2ca9927",
+        "message": "test(iam-role): apaga o template dos testes retirados",
+        "date": "2026-12-24T01:10:43Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/2ca9927048dd38d975ec3e05c1de2ff2dc466256"
       },
       {
-        "sha": "e6a5f36",
-        "message": "docs: atualizando links da doc no readthedocs",
-        "date": "2023-03-03T02:36:50Z",
-        "url": "https://github.com/ThiagoPanini/pandora/commit/e6a5f36c6fd031b64699ddfffb1bb7de9861ad7a"
+        "sha": "65c0d92",
+        "message": "docs: mede o critério de abandono do apply real no push de um só módulo",
+        "date": "2026-12-24T01:10:43Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/65c0d926f2176d687e235ffec97fc938dbe8de8c"
       },
       {
-        "sha": "0b57fe3",
-        "message": "docs: corrigindo rotas na doc e aprimorando detalhes",
-        "date": "2023-03-03T00:49:00Z",
-        "url": "https://github.com/ThiagoPanini/pandora/commit/0b57fe351f8dbeabcf7d6c9834fbf9db0bcbc41d"
+        "sha": "b56ab90",
+        "message": "chore: faz o Renovate esperar 7 dias e abrir PRs às segundas-feiras",
+        "date": "2026-12-24T01:10:43Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/b56ab9058340415ecbf53efffd5f45866f5f848f"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-18",
-        "count": 0
-      },
       {
         "date": "2026-12-19",
         "count": 0
@@ -66,69 +66,64 @@
       },
       {
         "date": "2026-12-23",
-        "count": 0
+        "count": 59
       },
       {
         "date": "2026-12-24",
+        "count": 38
+      },
+      {
+        "date": "2026-12-25",
         "count": 0
       }
     ]
   },
   {
-    "name": "datadelivery",
-    "description": "Um módulo Terraform open source capaz de proporcionar um toolkit completo de infraestrutura para que usuários iniciem suas respectivas jornadas de exploração em serviços de Analytics na AWS.",
-    "url": "https://github.com/ThiagoPanini/datadelivery",
-    "language": "HCL",
+    "name": "skills",
+    "description": "🪚 My AI skills toolbox",
+    "url": "https://github.com/ThiagoPanini/skills",
+    "language": "JavaScript",
     "technologies": [
-      "HCL"
+      "JavaScript",
+      "Python"
     ],
-    "stars": 4,
-    "forks": 1,
-    "topics": [
-      "analytics",
-      "athena",
-      "aws",
-      "catalog",
-      "crawler"
-    ],
-    "pushedAt": "2026-12-24T02:31:37Z",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "pushedAt": "2026-12-24T21:57:03Z",
     "lastCommits": [
       {
-        "sha": "3186c86",
-        "message": "Merge pull request #18 from ThiagoPanini/v1.0.x",
-        "date": "2024-08-13T14:37:58Z",
-        "url": "https://github.com/ThiagoPanini/datadelivery/commit/3186c86456a16cb8f8d4d537f764d919602f09ff"
+        "sha": "e004055",
+        "message": "O job de entrega e os scripts ganham autoteste, e o protocolo mora num lugar só (#398)",
+        "date": "2026-12-24T21:57:01Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/e004055094a5db52d3d5b624a24fbe03ccb4fd38"
       },
       {
-        "sha": "0bf6996",
-        "message": "docs: aprimorando documentação e ajustando referências de links e assets",
-        "date": "2024-08-13T14:17:54Z",
-        "url": "https://github.com/ThiagoPanini/datadelivery/commit/0bf69968c0201aa8671a86deafb15428a6988f18"
+        "sha": "84cbb14",
+        "message": "O acervo tem um padrão de skill, um gate leve e entrega pelo push (#386) (#397)",
+        "date": "2026-12-24T21:27:12Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/84cbb145520e66fe0634128fd6e444d51bdd95b8"
       },
       {
-        "sha": "8754a65",
-        "message": "docs: atualizando README do repositório",
-        "date": "2024-08-13T14:17:27Z",
-        "url": "https://github.com/ThiagoPanini/datadelivery/commit/8754a6555cb11d9a2340088abb0faf456d215bb9"
+        "sha": "2cd12c2",
+        "message": "A afirmação cabe até seis linhas, os limiares seguem a escala de 3 px, todo indício de regra do kit abre passe e o pypdf só se lê com uv (decisões do dono sobre a revisão de código, #271) (#380)",
+        "date": "2026-12-07T20:17:07Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/2cd12c2d216ad86e61e6693fcd143d00de70321e"
       },
       {
-        "sha": "9205331",
-        "message": "docs: atualizando documentação e organizando repositório",
-        "date": "2024-08-10T01:55:41Z",
-        "url": "https://github.com/ThiagoPanini/datadelivery/commit/9205331aa4cd11b4e0d0ad8909afb667ce0d54b8"
+        "sha": "b220baa",
+        "message": "O erro que o navegador devolve cabe numa linha, e a prova do compose volta a verde (#384)",
+        "date": "2026-12-07T19:07:56Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/b220baae63ca538be4065efdd3cea81e47a229a2"
       },
       {
-        "sha": "bfc877f",
-        "message": "fix: alteração de nomes de diretórios para melhor organização",
-        "date": "2024-08-08T14:20:19Z",
-        "url": "https://github.com/ThiagoPanini/datadelivery/commit/bfc877f186d4bf0a759c123cace475d588a57af1"
+        "sha": "258f8ef",
+        "message": "O leitor de material, o desenhador e o montador depois da revisão: unidade da escala, pdf em colunas, gráfico novo do pptx, nome e nota que sumiam, figure aninhado, NaN, percentual e campo ignorado (revisão de código do python, #271) (#381)",
+        "date": "2026-12-07T18:19:32Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/258f8efe12f81c4330cae9b6440db23a3418e3da"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-18",
-        "count": 0
-      },
       {
         "date": "2026-12-19",
         "count": 0
@@ -151,6 +146,10 @@
       },
       {
         "date": "2026-12-24",
+        "count": 0
+      },
+      {
+        "date": "2026-12-25",
         "count": 0
       }
     ]
@@ -170,8 +169,14 @@
       "front-end",
       "website"
     ],
-    "pushedAt": "2026-12-24T02:31:37Z",
+    "pushedAt": "2026-12-24T16:58:31Z",
     "lastCommits": [
+      {
+        "sha": "e9bf909",
+        "message": "chore(data): daily refresh 2026-12-24",
+        "date": "2026-12-24T16:58:30Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/e9bf909c5c5437dd9283842afcd39bf963cadc69"
+      },
       {
         "sha": "c029a22",
         "message": "chore(data): daily refresh 2026-12-23",
@@ -195,19 +200,9 @@
         "message": "chore(data): daily refresh 2026-12-20",
         "date": "2026-12-20T15:30:13Z",
         "url": "https://github.com/ThiagoPanini/panpan/commit/90e388e492eb3a31822bbcf0138f01e6b7541768"
-      },
-      {
-        "sha": "7b1994c",
-        "message": "chore(data): daily refresh 2026-12-19",
-        "date": "2026-12-19T15:18:35Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/7b1994cf4f67c7e863b1486567df65588e06d2e1"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-18",
-        "count": 0
-      },
       {
         "date": "2026-12-19",
         "count": 0
@@ -230,6 +225,10 @@
       },
       {
         "date": "2026-12-24",
+        "count": 0
+      },
+      {
+        "date": "2026-12-25",
         "count": 0
       }
     ]
