@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:58:59.297Z",
+  "generatedAt": "2026-12-26T15:58:54.098Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
@@ -25,27 +25,27 @@
     {
       "name": "JavaScript",
       "score": 81.4,
-      "percentage": 42.3
+      "percentage": 43.9
     },
     {
       "name": "CSS",
       "score": 36.7,
-      "percentage": 19.1
+      "percentage": 19.8
     },
     {
       "name": "Astro",
       "score": 29.3,
-      "percentage": 15.2
+      "percentage": 15.8
     },
     {
       "name": "Shell",
-      "score": 29,
-      "percentage": 15.1
+      "score": 21.9,
+      "percentage": 11.8
     },
     {
       "name": "TypeScript",
       "score": 16,
-      "percentage": 8.3
+      "percentage": 8.6
     }
   ]
 }

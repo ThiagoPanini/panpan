@@ -1,16 +1,16 @@
 {
-  "weekStart": "2026-12-18",
-  "weekEnd": "2026-12-24",
-  "generatedAt": "2026-12-25T16:58:58.321Z",
-  "summary": "100 commits, 6 PRs, 38 issues closed across datadelivery, callisto, filescope this week.",
+  "weekStart": "2026-12-19",
+  "weekEnd": "2026-12-25",
+  "generatedAt": "2026-12-26T15:58:52.887Z",
+  "summary": "101 commits, 6 PRs, 31 issues closed across tfbox, skills, datadelivery this week.",
   "stats": {
-    "commits": 100,
+    "commits": 101,
     "reposTouched": [
+      "tfbox",
+      "skills",
       "datadelivery",
       "callisto",
       "filescope",
-      "tfbox",
-      "skills",
       "pynvest",
       "ethitorial",
       "life-under-control",

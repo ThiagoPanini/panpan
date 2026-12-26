@@ -14,8 +14,26 @@
       "aws",
       "terraform"
     ],
-    "pushedAt": "2026-12-24T23:10:52Z",
+    "pushedAt": "2026-12-26T15:43:51Z",
     "lastCommits": [
+      {
+        "sha": "536010c",
+        "message": "ci: aplica a retrospectiva do load-balancer e recusa atributo nulo na escala do ecs-service (#199)",
+        "date": "2026-12-26T14:44:37Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/536010c4bab5a369283c306d81d4ba003523a203"
+      },
+      {
+        "sha": "02d7478",
+        "message": "feat: acrescenta o módulo load-balancer e liga o ecs-service a ele (#197)",
+        "date": "2026-12-26T02:54:50Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/02d7478c612cb52bc7e0ec657ca0315cf4714df0"
+      },
+      {
+        "sha": "ee6ea72",
+        "message": "feat: acrescenta o módulo ecs-service, com o papel de teste e a limpeza que o provam (#181)",
+        "date": "2026-12-25T18:58:01Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/ee6ea7293ddf32846fe94ff59daa570826ce96f6"
+      },
       {
         "sha": "0318668",
         "message": "ci: confere a política do papel de teste e tira os atritos achados na retrospectiva (#165)",
@@ -27,31 +45,9 @@
         "message": "feat: acrescenta o módulo ecs-cluster, com o papel de teste e a limpeza que o provam (#164)",
         "date": "2026-12-24T22:32:31Z",
         "url": "https://github.com/ThiagoPanini/tfbox/commit/feb1d1feabb7e05c04093f9e4b3f70468280ec78"
-      },
-      {
-        "sha": "2ca9927",
-        "message": "test(iam-role): apaga o template dos testes retirados",
-        "date": "2026-12-24T01:10:43Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/2ca9927048dd38d975ec3e05c1de2ff2dc466256"
-      },
-      {
-        "sha": "65c0d92",
-        "message": "docs: mede o critério de abandono do apply real no push de um só módulo",
-        "date": "2026-12-24T01:10:43Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/65c0d926f2176d687e235ffec97fc938dbe8de8c"
-      },
-      {
-        "sha": "b56ab90",
-        "message": "chore: faz o Renovate esperar 7 dias e abrir PRs às segundas-feiras",
-        "date": "2026-12-24T01:10:43Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/b56ab9058340415ecbf53efffd5f45866f5f848f"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-19",
-        "count": 0
-      },
       {
         "date": "2026-12-20",
         "count": 0
@@ -74,7 +70,11 @@
       },
       {
         "date": "2026-12-25",
-        "count": 0
+        "count": 1
+      },
+      {
+        "date": "2026-12-26",
+        "count": 2
       }
     ]
   },
@@ -90,8 +90,14 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-24T21:57:03Z",
+    "pushedAt": "2026-12-26T15:02:31Z",
     "lastCommits": [
+      {
+        "sha": "b11208a",
+        "message": "Skill nova: panlabs-tfbox-module-planner planeja um módulo do tfbox antes da spec (#399)",
+        "date": "2026-12-26T15:02:29Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/b11208af219b5bd3b76b494949aff82e27c5b916"
+      },
       {
         "sha": "e004055",
         "message": "O job de entrega e os scripts ganham autoteste, e o protocolo mora num lugar só (#398)",
@@ -115,19 +121,9 @@
         "message": "O erro que o navegador devolve cabe numa linha, e a prova do compose volta a verde (#384)",
         "date": "2026-12-07T19:07:56Z",
         "url": "https://github.com/ThiagoPanini/skills/commit/b220baae63ca538be4065efdd3cea81e47a229a2"
-      },
-      {
-        "sha": "258f8ef",
-        "message": "O leitor de material, o desenhador e o montador depois da revisão: unidade da escala, pdf em colunas, gráfico novo do pptx, nome e nota que sumiam, figure aninhado, NaN, percentual e campo ignorado (revisão de código do python, #271) (#381)",
-        "date": "2026-12-07T18:19:32Z",
-        "url": "https://github.com/ThiagoPanini/skills/commit/258f8efe12f81c4330cae9b6440db23a3418e3da"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-19",
-        "count": 0
-      },
       {
         "date": "2026-12-20",
         "count": 0
@@ -151,6 +147,10 @@
       {
         "date": "2026-12-25",
         "count": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0
       }
     ]
   },
@@ -169,8 +169,14 @@
       "front-end",
       "website"
     ],
-    "pushedAt": "2026-12-24T16:58:31Z",
+    "pushedAt": "2026-12-25T16:59:00Z",
     "lastCommits": [
+      {
+        "sha": "3ea4b38",
+        "message": "chore(data): daily refresh 2026-12-25",
+        "date": "2026-12-25T16:58:59Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/3ea4b387cc57153464f3dd1f27b06ed925ab5d5e"
+      },
       {
         "sha": "e9bf909",
         "message": "chore(data): daily refresh 2026-12-24",
@@ -194,19 +200,9 @@
         "message": "chore(data): daily refresh 2026-12-21",
         "date": "2026-12-21T19:38:26Z",
         "url": "https://github.com/ThiagoPanini/panpan/commit/36da101c08d84d5e0699ea7cfc002c4e58a56303"
-      },
-      {
-        "sha": "90e388e",
-        "message": "chore(data): daily refresh 2026-12-20",
-        "date": "2026-12-20T15:30:13Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/90e388e492eb3a31822bbcf0138f01e6b7541768"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-19",
-        "count": 0
-      },
       {
         "date": "2026-12-20",
         "count": 0
@@ -229,6 +225,10 @@
       },
       {
         "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
         "count": 0
       }
     ]
