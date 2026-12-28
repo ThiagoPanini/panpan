@@ -14,51 +14,47 @@
       "aws",
       "terraform"
     ],
-    "pushedAt": "2026-12-27T16:38:36Z",
+    "pushedAt": "2026-12-28T20:30:27Z",
     "lastCommits": [
       {
-        "sha": "e3589ee",
-        "message": "feat: add the vpc module and let lambda-function join a network (#272)",
-        "date": "2026-12-27T16:38:18Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/e3589ee4ddaacc9ec044f81217919217a59a61cf"
+        "sha": "45fb0c4",
+        "message": "feat(lambda-function): deploy a zip that is ready (#328)",
+        "date": "2026-12-28T18:54:06Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/45fb0c402d36a7b170c6ec68981bdd3f5b99d2a4"
       },
       {
-        "sha": "9febf29",
-        "message": "ci: catch a fixed zone and a lost replacement order, and keep ci:watch running (#273)",
-        "date": "2026-12-27T16:27:25Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/9febf29b577fba03415dbd37b30331740d5f48dc"
+        "sha": "1fd93f4",
+        "message": "feat(rds-aurora): add a module for an Aurora cluster of PostgreSQL or MySQL (#324)",
+        "date": "2026-12-28T18:11:41Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/1fd93f4343d874018c6d52505835d1bde0bd91ce"
       },
       {
-        "sha": "d77960b",
-        "message": "ci: let the test role and the cleanup handle VPC networks (#271)",
-        "date": "2026-12-27T16:01:34Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/d77960bd4e7e05c038dd7c970289e3e97844cf03"
+        "sha": "794c31d",
+        "message": "ci: teach the harness about AWS WAF (#325)",
+        "date": "2026-12-28T17:06:41Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/794c31dd5cfa9d69ab5251fc2d1af65432b26a93"
       },
       {
-        "sha": "f75d603",
-        "message": "feat(s3-bucket): add a module for a private S3 bucket (#270)",
-        "date": "2026-12-27T13:35:13Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/f75d603b9f79cc513df8e918bd3f26803ff340b6"
+        "sha": "65551be",
+        "message": "ci: teach the harness about Aurora clusters (#323)",
+        "date": "2026-12-28T16:14:30Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/65551beec51270a359bcf5da630fcfc4820e5941"
       },
       {
-        "sha": "058e100",
-        "message": "feat: add the api-gateway module and connect the ECS, Lambda and load balancer modules to it (#252)",
-        "date": "2026-12-27T13:18:23Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/058e1000ee44c213321d28437ffada6f3a13e230"
+        "sha": "10d8f89",
+        "message": "feat(secretsmanager-secret): add a module for the secret of an application (#290)",
+        "date": "2026-12-28T03:22:38Z",
+        "url": "https://github.com/ThiagoPanini/tfbox/commit/10d8f89ae7a945e8d333ce5d9fd288a2919edf3a"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-21",
-        "count": 0
-      },
       {
         "date": "2026-12-22",
         "count": 0
       },
       {
         "date": "2026-12-23",
-        "count": 44
+        "count": 28
       },
       {
         "date": "2026-12-24",
@@ -74,60 +70,35 @@
       },
       {
         "date": "2026-12-27",
-        "count": 12
+        "count": 18
+      },
+      {
+        "date": "2026-12-28",
+        "count": 10
       }
     ]
   },
   {
-    "name": "skills",
-    "description": "🪚 My AI skills toolbox",
-    "url": "https://github.com/ThiagoPanini/skills",
-    "language": "JavaScript",
+    "name": "portfolio",
+    "description": "💻 The place you will find some useful things about me",
+    "url": "https://github.com/ThiagoPanini/portfolio",
+    "language": "Unknown",
     "technologies": [
-      "JavaScript",
-      "Python"
+      "Unknown"
     ],
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-27T02:10:26Z",
+    "pushedAt": "2026-12-28T14:37:36Z",
     "lastCommits": [
       {
-        "sha": "d85489a",
-        "message": "O planejador de módulos do tfbox tira os experimentos de Terraform do repositório (#400)",
-        "date": "2026-12-27T02:10:24Z",
-        "url": "https://github.com/ThiagoPanini/skills/commit/d85489a41ce501344d92318ea1b8c267804084db"
-      },
-      {
-        "sha": "b11208a",
-        "message": "Skill nova: panlabs-tfbox-module-planner planeja um módulo do tfbox antes da spec (#399)",
-        "date": "2026-12-26T15:02:29Z",
-        "url": "https://github.com/ThiagoPanini/skills/commit/b11208af219b5bd3b76b494949aff82e27c5b916"
-      },
-      {
-        "sha": "e004055",
-        "message": "O job de entrega e os scripts ganham autoteste, e o protocolo mora num lugar só (#398)",
-        "date": "2026-12-24T21:57:01Z",
-        "url": "https://github.com/ThiagoPanini/skills/commit/e004055094a5db52d3d5b624a24fbe03ccb4fd38"
-      },
-      {
-        "sha": "84cbb14",
-        "message": "O acervo tem um padrão de skill, um gate leve e entrega pelo push (#386) (#397)",
-        "date": "2026-12-24T21:27:12Z",
-        "url": "https://github.com/ThiagoPanini/skills/commit/84cbb145520e66fe0634128fd6e444d51bdd95b8"
-      },
-      {
-        "sha": "2cd12c2",
-        "message": "A afirmação cabe até seis linhas, os limiares seguem a escala de 3 px, todo indício de regra do kit abre passe e o pypdf só se lê com uv (decisões do dono sobre a revisão de código, #271) (#380)",
-        "date": "2026-12-07T20:17:07Z",
-        "url": "https://github.com/ThiagoPanini/skills/commit/2cd12c2d216ad86e61e6693fcd143d00de70321e"
+        "sha": "b62303f",
+        "message": "Initial commit",
+        "date": "2026-12-28T14:37:35Z",
+        "url": "https://github.com/ThiagoPanini/portfolio/commit/b62303fba9cfa3228a68d452ce8610da69aa562cf8b1d23e8d1f867817e13630"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-21",
-        "count": 0
-      },
       {
         "date": "2026-12-22",
         "count": 0
@@ -151,62 +122,59 @@
       {
         "date": "2026-12-27",
         "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 1
       }
     ]
   },
   {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
+    "name": "minimal-me",
+    "description": "Minimal Me: sistema operacional pessoal de conhecimento, com assistente de IA e blog público.",
+    "url": "https://github.com/ThiagoPanini/minimal-me",
+    "language": "TypeScript",
     "technologies": [
-      "CSS",
-      "Astro"
+      "TypeScript",
+      "JavaScript"
     ],
     "stars": 0,
     "forks": 0,
-    "topics": [
-      "front-end",
-      "website"
-    ],
-    "pushedAt": "2026-12-26T15:58:57Z",
+    "topics": [],
+    "pushedAt": "2026-12-28T09:37:00Z",
     "lastCommits": [
       {
-        "sha": "3cd1600",
-        "message": "chore(data): daily refresh 2026-12-26",
-        "date": "2026-12-26T15:58:54Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/3cd16001088d3b57ee1db4394f6abaf128510d07"
+        "sha": "7e9ed7c",
+        "message": "build(deps): Bump nginx/nginx-unprivileged from `41186d0` to `cc3bcf4` in /apps/web (#107)",
+        "date": "2026-12-28T09:36:58Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/7e9ed7cd7eee37fa4611c6601f81eb0fd972f4bb"
       },
       {
-        "sha": "3ea4b38",
-        "message": "chore(data): daily refresh 2026-12-25",
-        "date": "2026-12-25T16:58:59Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/3ea4b387cc57153464f3dd1f27b06ed925ab5d5e"
+        "sha": "cd0503a",
+        "message": "build(deps): Bump node from `dba4ec1` to `fc3d17e` in /apps/web (#108)",
+        "date": "2026-12-28T09:36:30Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/cd0503ad7fb92af8eaf721f5e43aad07fdd65bc0"
       },
       {
-        "sha": "e9bf909",
-        "message": "chore(data): daily refresh 2026-12-24",
-        "date": "2026-12-24T16:58:30Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/e9bf909c5c5437dd9283842afcd39bf963cadc69"
+        "sha": "15fcfcc",
+        "message": "build(deps): Bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the github-actions group (#109)",
+        "date": "2026-12-28T09:35:47Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/15fcfcc4c02333f422f7af8fd02833d31c32ed89"
       },
       {
-        "sha": "c029a22",
-        "message": "chore(data): daily refresh 2026-12-23",
-        "date": "2026-12-23T16:58:37Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/c029a22e01a42d6f4a7ef106964841df3c24148e"
+        "sha": "f59aa2b",
+        "message": "build(deps): Bump nginx/nginx-unprivileged from `9a8911e` to `41186d0` in /apps/web (#105)",
+        "date": "2026-12-21T09:37:17Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/f59aa2b3d8aeea2c5be27e5882d1f02b83e7be4d"
       },
       {
-        "sha": "a1fbbcc",
-        "message": "chore(data): daily refresh 2026-12-22",
-        "date": "2026-12-22T17:20:56Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/a1fbbcc0a4495ac8c716f634ddbccecbc8fd49fe"
+        "sha": "8cfc14b",
+        "message": "build(deps): Bump the docker group in /apps/web with 2 updates (#103)",
+        "date": "2026-12-14T09:39:16Z",
+        "url": "https://github.com/ThiagoPanini/minimal-me/commit/8cfc14bad39679f2e0e045b34632d7e12cddd470"
       }
     ],
     "commitActivity": [
-      {
-        "date": "2026-12-21",
-        "count": 0
-      },
       {
         "date": "2026-12-22",
         "count": 0
@@ -229,6 +197,10 @@
       },
       {
         "date": "2026-12-27",
+        "count": 0
+      },
+      {
+        "date": "2026-12-28",
         "count": 0
       }
     ]
