@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T20:32:16.190Z",
+  "generatedAt": "2026-12-29T17:39:26.315Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
     "tfbox",
+    "panpan",
     "portfolio",
     "minimal-me",
-    "panpan",
     "skills"
   ],
   "primaryStack": [
@@ -24,13 +24,13 @@
   "topLanguages": [
     {
       "name": "JavaScript",
-      "score": 121,
-      "percentage": 43.2
+      "score": 120.9,
+      "percentage": 43.3
     },
     {
       "name": "TypeScript",
       "score": 72.8,
-      "percentage": 26
+      "percentage": 26.1
     },
     {
       "name": "CSS",
@@ -44,8 +44,8 @@
     },
     {
       "name": "Shell",
-      "score": 17.1,
-      "percentage": 6.1
+      "score": 16,
+      "percentage": 5.7
     }
   ]
 }
