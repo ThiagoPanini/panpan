@@ -1,5 +1,84 @@
 [
   {
+    "name": "panpan",
+    "description": "✨ A personal webpage where you can find relevant technical information about me",
+    "url": "https://github.com/ThiagoPanini/panpan",
+    "language": "CSS",
+    "technologies": [
+      "CSS",
+      "Astro"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "front-end",
+      "website"
+    ],
+    "pushedAt": "2026-12-29T17:39:28Z",
+    "lastCommits": [
+      {
+        "sha": "cafbb9e",
+        "message": "chore(data): daily refresh 2026-12-29",
+        "date": "2026-12-29T17:39:26Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/cafbb9e4e1c1e4b1f8ea97dc8123f65d5bd409d2"
+      },
+      {
+        "sha": "d9cced7",
+        "message": "chore(data): daily refresh 2026-12-28",
+        "date": "2026-12-28T20:32:16Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/d9cced7743de366db433a180e7ecf282727cdc23"
+      },
+      {
+        "sha": "019ea76",
+        "message": "chore(data): daily refresh 2026-12-27",
+        "date": "2026-12-27T16:45:38Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/019ea763ffed2754dbbc1bf02bb97f31fcc70da6"
+      },
+      {
+        "sha": "3cd1600",
+        "message": "chore(data): daily refresh 2026-12-26",
+        "date": "2026-12-26T15:58:54Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/3cd16001088d3b57ee1db4394f6abaf128510d07"
+      },
+      {
+        "sha": "3ea4b38",
+        "message": "chore(data): daily refresh 2026-12-25",
+        "date": "2026-12-25T16:58:59Z",
+        "url": "https://github.com/ThiagoPanini/panpan/commit/3ea4b387cc57153464f3dd1f27b06ed925ab5d5e"
+      }
+    ],
+    "commitActivity": [
+      {
+        "date": "2026-12-24",
+        "count": 0
+      },
+      {
+        "date": "2026-12-25",
+        "count": 0
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0
+      },
+      {
+        "date": "2026-12-27",
+        "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0
+      },
+      {
+        "date": "2026-12-30",
+        "count": 0
+      }
+    ]
+  },
+  {
     "name": "tfbox",
     "description": "📦 A collection of production-ready Terraform modules focused on AWS environments",
     "url": "https://github.com/ThiagoPanini/tfbox",
@@ -49,10 +128,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-12-23",
-        "count": 22
-      },
-      {
         "date": "2026-12-24",
         "count": 38
       },
@@ -75,84 +150,9 @@
       {
         "date": "2026-12-29",
         "count": 2
-      }
-    ]
-  },
-  {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
-    "technologies": [
-      "CSS",
-      "Astro"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "front-end",
-      "website"
-    ],
-    "pushedAt": "2026-12-28T20:32:17Z",
-    "lastCommits": [
-      {
-        "sha": "d9cced7",
-        "message": "chore(data): daily refresh 2026-12-28",
-        "date": "2026-12-28T20:32:16Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/d9cced7743de366db433a180e7ecf282727cdc23"
       },
       {
-        "sha": "019ea76",
-        "message": "chore(data): daily refresh 2026-12-27",
-        "date": "2026-12-27T16:45:38Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/019ea763ffed2754dbbc1bf02bb97f31fcc70da6"
-      },
-      {
-        "sha": "3cd1600",
-        "message": "chore(data): daily refresh 2026-12-26",
-        "date": "2026-12-26T15:58:54Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/3cd16001088d3b57ee1db4394f6abaf128510d07"
-      },
-      {
-        "sha": "3ea4b38",
-        "message": "chore(data): daily refresh 2026-12-25",
-        "date": "2026-12-25T16:58:59Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/3ea4b387cc57153464f3dd1f27b06ed925ab5d5e"
-      },
-      {
-        "sha": "e9bf909",
-        "message": "chore(data): daily refresh 2026-12-24",
-        "date": "2026-12-24T16:58:30Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/e9bf909c5c5437dd9283842afcd39bf963cadc69"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-12-23",
-        "count": 0
-      },
-      {
-        "date": "2026-12-24",
-        "count": 0
-      },
-      {
-        "date": "2026-12-25",
-        "count": 0
-      },
-      {
-        "date": "2026-12-26",
-        "count": 0
-      },
-      {
-        "date": "2026-12-27",
-        "count": 0
-      },
-      {
-        "date": "2026-12-28",
-        "count": 0
-      },
-      {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 0
       }
     ]
@@ -179,10 +179,6 @@
     ],
     "commitActivity": [
       {
-        "date": "2026-12-23",
-        "count": 0
-      },
-      {
         "date": "2026-12-24",
         "count": 0
       },
@@ -204,6 +200,10 @@
       },
       {
         "date": "2026-12-29",
+        "count": 0
+      },
+      {
+        "date": "2026-12-30",
         "count": 0
       }
     ]
