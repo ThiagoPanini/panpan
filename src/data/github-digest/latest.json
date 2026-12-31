@@ -1,10 +1,10 @@
 {
-  "weekStart": "2026-12-23",
-  "weekEnd": "2026-12-29",
-  "generatedAt": "2026-12-30T20:53:11.562Z",
-  "summary": "100 commits, 42 PRs, 45 issues closed across tfbox, skills this week.",
+  "weekStart": "2026-12-24",
+  "weekEnd": "2026-12-30",
+  "generatedAt": "2026-12-31T17:39:48.268Z",
+  "summary": "78 commits, 42 PRs, 45 issues closed across tfbox, skills this week.",
   "stats": {
-    "commits": 100,
+    "commits": 78,
     "reposTouched": [
       "tfbox",
       "skills"
