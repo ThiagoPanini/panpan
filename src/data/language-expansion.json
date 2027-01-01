@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T17:39:49.758Z",
+  "generatedAt": "2027-01-01T17:52:55.509Z",
   "metric": "weighted_language_share",
   "metricDescription": "Aggregated language share across the 5 most recently active repositories, normalized to 100%.",
   "repoCount": 5,
   "selectedRepos": [
-    "panpan",
-    "tfbox",
-    "portfolio",
-    "minimal-me",
-    "skills"
+    "skills",
+    "portfolio-web",
+    "portfolio-infra",
+    "portfolio-api",
+    "tfbox"
   ],
   "primaryStack": [
     "Python",
@@ -24,28 +24,28 @@
   "topLanguages": [
     {
       "name": "JavaScript",
-      "score": 120.9,
-      "percentage": 43.3
-    },
-    {
-      "name": "TypeScript",
-      "score": 72.8,
-      "percentage": 26.1
-    },
-    {
-      "name": "CSS",
-      "score": 40,
-      "percentage": 14.3
-    },
-    {
-      "name": "Astro",
-      "score": 29.3,
-      "percentage": 10.5
+      "score": 61.8,
+      "percentage": 68
     },
     {
       "name": "Shell",
       "score": 16,
-      "percentage": 5.7
+      "percentage": 17.6
+    },
+    {
+      "name": "HTML",
+      "score": 11.5,
+      "percentage": 12.7
+    },
+    {
+      "name": "CSS",
+      "score": 1.6,
+      "percentage": 1.8
+    },
+    {
+      "name": "Awk",
+      "score": 0,
+      "percentage": 0
     }
   ]
 }

@@ -1,151 +1,65 @@
 [
   {
-    "name": "panpan",
-    "description": "✨ A personal webpage where you can find relevant technical information about me",
-    "url": "https://github.com/ThiagoPanini/panpan",
-    "language": "CSS",
+    "name": "skills",
+    "description": "🪚 My AI skills toolbox",
+    "url": "https://github.com/ThiagoPanini/skills",
+    "language": "JavaScript",
     "technologies": [
-      "CSS",
-      "Astro"
-    ],
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "front-end",
-      "website"
-    ],
-    "pushedAt": "2026-12-30T20:53:14Z",
-    "lastCommits": [
-      {
-        "sha": "daca56c",
-        "message": "chore(data): daily refresh 2026-12-30",
-        "date": "2026-12-30T20:53:13Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/daca56c53747f1a1b777cc22a779bda8b71d47e2"
-      },
-      {
-        "sha": "cafbb9e",
-        "message": "chore(data): daily refresh 2026-12-29",
-        "date": "2026-12-29T17:39:26Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/cafbb9e4e1c1e4b1f8ea97dc8123f65d5bd409d2"
-      },
-      {
-        "sha": "d9cced7",
-        "message": "chore(data): daily refresh 2026-12-28",
-        "date": "2026-12-28T20:32:16Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/d9cced7743de366db433a180e7ecf282727cdc23"
-      },
-      {
-        "sha": "019ea76",
-        "message": "chore(data): daily refresh 2026-12-27",
-        "date": "2026-12-27T16:45:38Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/019ea763ffed2754dbbc1bf02bb97f31fcc70da6"
-      },
-      {
-        "sha": "3cd1600",
-        "message": "chore(data): daily refresh 2026-12-26",
-        "date": "2026-12-26T15:58:54Z",
-        "url": "https://github.com/ThiagoPanini/panpan/commit/3cd16001088d3b57ee1db4394f6abaf128510d07"
-      }
-    ],
-    "commitActivity": [
-      {
-        "date": "2026-12-25",
-        "count": 0
-      },
-      {
-        "date": "2026-12-26",
-        "count": 0
-      },
-      {
-        "date": "2026-12-27",
-        "count": 0
-      },
-      {
-        "date": "2026-12-28",
-        "count": 0
-      },
-      {
-        "date": "2026-12-29",
-        "count": 0
-      },
-      {
-        "date": "2026-12-30",
-        "count": 0
-      },
-      {
-        "date": "2026-12-31",
-        "count": 0
-      }
-    ]
-  },
-  {
-    "name": "tfbox",
-    "description": "📦 A collection of production-ready Terraform modules focused on AWS environments",
-    "url": "https://github.com/ThiagoPanini/tfbox",
-    "language": "HCL",
-    "technologies": [
-      "HCL",
+      "JavaScript",
       "Python"
     ],
     "stars": 0,
     "forks": 0,
-    "topics": [
-      "aws",
-      "terraform"
-    ],
-    "pushedAt": "2026-12-29T14:36:49Z",
+    "topics": [],
+    "pushedAt": "2027-01-01T17:20:02Z",
     "lastCommits": [
       {
-        "sha": "06d88f6",
-        "message": "feat(api-gateway-rest): add a module for a REST API (#326)",
-        "date": "2026-12-29T14:36:16Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/06d88f6a2addd2dbe80b0a7e9a8f0ae58f56ec2d"
+        "sha": "d511e26",
+        "message": "Os testes da panlabs-init-project passam a morar no acervo, fora do gate (#402)",
+        "date": "2027-01-01T17:19:59Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/d511e26c8d06a25d2a99b1f7e70247e338980911"
       },
       {
-        "sha": "51f3a4c",
-        "message": "ci: let the test role read the tags of a domain name access association (#333)",
-        "date": "2026-12-29T13:17:00Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/51f3a4c90c3d2e75f9500038b25a81e3fad990e5"
+        "sha": "810e873",
+        "message": "Skill nova: panlabs-init-project leva um projeto de um parágrafo até os repositórios prontos para a primeira spec (#401)",
+        "date": "2027-01-01T17:04:48Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/810e873a0cee71fcb3647742c2360c31f16615c9"
       },
       {
-        "sha": "637b251",
-        "message": "ci: let the test role put a web ACL on a stage of a REST API (#332)",
-        "date": "2026-12-28T23:46:23Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/637b251bc4498945d096e6f0585aabae1938d167"
+        "sha": "d85489a",
+        "message": "O planejador de módulos do tfbox tira os experimentos de Terraform do repositório (#400)",
+        "date": "2026-12-27T02:10:24Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/d85489a41ce501344d92318ea1b8c267804084db"
       },
       {
-        "sha": "4f9fd79",
-        "message": "ci: let the test role tag the user pool that it creates (#331)",
-        "date": "2026-12-28T21:59:58Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/4f9fd793b35719425b1450cdee27daeb3e383c78"
+        "sha": "b11208a",
+        "message": "Skill nova: panlabs-tfbox-module-planner planeja um módulo do tfbox antes da spec (#399)",
+        "date": "2026-12-26T15:02:29Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/b11208af219b5bd3b76b494949aff82e27c5b916"
       },
       {
-        "sha": "0ef7292",
-        "message": "feat: add the waf-web-acl module and put a web ACL on the load balancer (#330)",
-        "date": "2026-12-28T21:12:12Z",
-        "url": "https://github.com/ThiagoPanini/tfbox/commit/0ef7292a749f6e12504b9ab452a2a784e8d74042"
+        "sha": "e004055",
+        "message": "O job de entrega e os scripts ganham autoteste, e o protocolo mora num lugar só (#398)",
+        "date": "2026-12-24T21:57:01Z",
+        "url": "https://github.com/ThiagoPanini/skills/commit/e004055094a5db52d3d5b624a24fbe03ccb4fd38"
       }
     ],
     "commitActivity": [
       {
-        "date": "2026-12-25",
-        "count": 1
-      },
-      {
         "date": "2026-12-26",
-        "count": 5
+        "count": 0
       },
       {
         "date": "2026-12-27",
-        "count": 18
+        "count": 0
       },
       {
         "date": "2026-12-28",
-        "count": 14
+        "count": 0
       },
       {
         "date": "2026-12-29",
-        "count": 2
+        "count": 0
       },
       {
         "date": "2026-12-30",
@@ -154,13 +68,17 @@
       {
         "date": "2026-12-31",
         "count": 0
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0
       }
     ]
   },
   {
-    "name": "portfolio",
-    "description": "💻 The place you will find some useful things about me",
-    "url": "https://github.com/ThiagoPanini/portfolio",
+    "name": "portfolio-web",
+    "description": "The website, built by Next.js as static files and published to a bucket.",
+    "url": "https://github.com/ThiagoPanini/portfolio-web",
     "language": "Unknown",
     "technologies": [
       "Unknown"
@@ -168,20 +86,9 @@
     "stars": 0,
     "forks": 0,
     "topics": [],
-    "pushedAt": "2026-12-28T14:37:36Z",
-    "lastCommits": [
-      {
-        "sha": "b62303f",
-        "message": "Initial commit",
-        "date": "2026-12-28T14:37:35Z",
-        "url": "https://github.com/ThiagoPanini/portfolio/commit/b62303fba9cfa3228a68d452ce8610da69aa562cf8b1d23e8d1f867817e13630"
-      }
-    ],
+    "pushedAt": "2027-01-01T16:33:11Z",
+    "lastCommits": [],
     "commitActivity": [
-      {
-        "date": "2026-12-25",
-        "count": 0
-      },
       {
         "date": "2026-12-26",
         "count": 0
@@ -192,7 +99,7 @@
       },
       {
         "date": "2026-12-28",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-29",
@@ -204,6 +111,54 @@
       },
       {
         "date": "2026-12-31",
+        "count": 0
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0
+      }
+    ]
+  },
+  {
+    "name": "portfolio-infra",
+    "description": "Creates everything the site uses on AWS and publishes the backend package.",
+    "url": "https://github.com/ThiagoPanini/portfolio-infra",
+    "language": "Unknown",
+    "technologies": [
+      "Unknown"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "pushedAt": "2027-01-01T16:33:06Z",
+    "lastCommits": [],
+    "commitActivity": [
+      {
+        "date": "2026-12-26",
+        "count": 0
+      },
+      {
+        "date": "2026-12-27",
+        "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0
+      },
+      {
+        "date": "2026-12-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0
+      },
+      {
+        "date": "2027-01-01",
         "count": 0
       }
     ]
